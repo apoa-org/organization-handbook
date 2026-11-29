@@ -1,0 +1,193 @@
+{
+  "schema_version": "0.1",
+  "as_of": "2026-11-30",
+  "purpose": "Candidate source catalogue only; no real-world ingestion approved. Specific licence/version/use and access must be reviewed first.",
+  "status_definitions": {
+    "LINK_ONLY": "General reference or research link; no property-level extraction, ingestion or republication",
+    "REVIEW_REQUIRED": "Permission not yet determined; no ingestion",
+    "APPROVED": "Use-specific documented clearance, with approval evidence and date",
+    "PUBLIC_CLEARED": "Explicit permission for publication in the specified scope"
+  },
+  "sources": [
+    {
+      "source_id": "rea-profile",
+      "organisation": "REA Group",
+      "title": "Property Profile guide",
+      "url": "https://help.realestate.com.au/hc/en-us/articles/115002014423-A-guide-to-Property-Profile-pages",
+      "terms_or_guidance_url": "https://about.realestate.com.au/terms-use/",
+      "rights_status": "LINK_ONLY",
+      "notes": "Reference only: REA terms prohibit automated access/scraping and constructing or populating property databases or insights products; do not populate manually either.",
+      "coverage": "national",
+      "approval": null
+    },
+    {
+      "source_id": "rea-property",
+      "organisation": "REA Group / PropTrack",
+      "title": "Property research portal",
+      "url": "https://www.property.com.au/",
+      "terms_or_guidance_url": "https://about.realestate.com.au/terms-use/",
+      "rights_status": "LINK_ONLY",
+      "notes": "General portal reference only; no property-level copying, indexing, photos, scraping or data ingestion without permission.",
+      "coverage": "national",
+      "approval": null
+    },
+    {
+      "source_id": "gnaf",
+      "organisation": "Department of Industry / Geoscape Australia",
+      "title": "Geocoded National Address File (G-NAF) and Administrative Boundaries",
+      "url": "https://www.industry.gov.au/publications/geocoded-national-address-file-g-naf-and-administrative-boundaries-ab-data",
+      "terms_or_guidance_url": "https://docs.geoscape.com.au/projects/gnafcore_info/en/stable/",
+      "rights_status": "REVIEW_REQUIRED",
+      "notes": "Quarterly national address data. Check exact dataset/version EULA, attribution, mailing restriction and proposed use; the Core documentation is not approval for all G-NAF datasets.",
+      "coverage": "national",
+      "approval": null
+    },
+    {
+      "source_id": "abs-asgs",
+      "organisation": "Australian Bureau of Statistics",
+      "title": "ASGS Edition 4 (July 2026–June 2031)",
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/latest-release",
+      "terms_or_guidance_url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-4-july-2026-june-2031/using-asgs",
+      "rights_status": "REVIEW_REQUIRED",
+      "notes": "Geographic standards and versioned statistical boundaries, not authoritative gazetted suburb boundaries; review dataset-specific terms.",
+      "coverage": "national",
+      "approval": null
+    },
+    {
+      "source_id": "abs-dwellings",
+      "organisation": "Australian Bureau of Statistics",
+      "title": "Total Value of Dwellings",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release",
+      "terms_or_guidance_url": null,
+      "rights_status": "REVIEW_REQUIRED",
+      "notes": "Aggregate dwelling statistics, not individual valuations; check publication terms and definitions.",
+      "coverage": "national",
+      "approval": null
+    },
+    {
+      "source_id": "nsw-psi",
+      "organisation": "Valuer General NSW",
+      "title": "Bulk property sales information",
+      "url": "https://valuation.property.nsw.gov.au/embed/propertySalesInformation",
+      "terms_or_guidance_url": "https://www.nsw.gov.au/housing-and-construction/land-values-nsw/how-to-find-property-sales-information",
+      "rights_status": "LINK_ONLY",
+      "notes": "1990 onward; official provider states CC BY-NC-ND 4.0 and requires PSI licence for commercial, business sharing or product/service use. No ingestion or processing unless specific use cleared.",
+      "coverage": "NSW",
+      "approval": null
+    },
+    {
+      "source_id": "vic-vgv",
+      "organisation": "Valuer-General Victoria",
+      "title": "Property sales statistics",
+      "url": "https://www.land.vic.gov.au/valuations/resources-and-reports/property-sales-statistics",
+      "terms_or_guidance_url": null,
+      "rights_status": "REVIEW_REQUIRED",
+      "notes": "Aggregate annual/quarterly suburb and municipality sales statistics; inspect specific file terms and data definitions.",
+      "coverage": "VIC",
+      "approval": null
+    },
+    {
+      "source_id": "vic-cav",
+      "organisation": "Consumer Affairs Victoria",
+      "title": "Property data provider guide",
+      "url": "https://www.consumer.vic.gov.au/housing/buying-and-selling-property/property-data",
+      "terms_or_guidance_url": null,
+      "rights_status": "LINK_ONLY",
+      "notes": "Government guide distinguishes sales history, price estimates, suburb statistics and commercial providers; links only, no implied provider endorsement.",
+      "coverage": "VIC",
+      "approval": null
+    },
+    {
+      "source_id": "vic-planning",
+      "organisation": "Land Victoria",
+      "title": "Property and parcel search / VicPlan",
+      "url": "https://www.land.vic.gov.au/maps-and-spatial/first-time-here/property-and-parcel-search",
+      "terms_or_guidance_url": null,
+      "rights_status": "REVIEW_REQUIRED",
+      "notes": "Property, parcel, council, planning zones/overlays and utilities. Check each underlying dataset and access terms; no owner identities.",
+      "coverage": "VIC",
+      "approval": null
+    },
+    {
+      "source_id": "vic-rent",
+      "organisation": "Homes Victoria",
+      "title": "Rental report",
+      "url": "https://www.dffh.vic.gov.au/publications/rental-report",
+      "terms_or_guidance_url": null,
+      "rights_status": "REVIEW_REQUIRED",
+      "notes": "Regional rental data; check definitions and licence before storing or publishing.",
+      "coverage": "VIC",
+      "approval": null
+    },
+    {
+      "source_id": "nsw-rent",
+      "organisation": "NSW Government",
+      "title": "Rental bond data",
+      "url": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/rental-bond-data",
+      "terms_or_guidance_url": null,
+      "rights_status": "REVIEW_REQUIRED",
+      "notes": "Check access, privacy, licence and aggregation before importing.",
+      "coverage": "NSW",
+      "approval": null
+    },
+    {
+      "source_id": "vic-zones",
+      "organisation": "Victorian Department of Education / DataVic",
+      "title": "Victorian Government School Zones 2027",
+      "url": "https://discover.data.vic.gov.au/dataset/victorian-government-school-zones-2027",
+      "terms_or_guidance_url": "https://www.findmyschool.vic.gov.au/",
+      "rights_status": "LINK_ONLY",
+      "notes": "Educational enrolment purpose and property-decision use warning. CC BY label does not establish suitability or approved product use. Do not derive property-level assignments without clearance.",
+      "coverage": "VIC",
+      "approval": null
+    },
+    {
+      "source_id": "school-national",
+      "organisation": "Australian Government / state education departments",
+      "title": "School enrolment and school location services",
+      "url": "https://my.gov.au/en/services/raising-kids/growing-up/primary-and-high-school",
+      "terms_or_guidance_url": null,
+      "rights_status": "LINK_ONLY",
+      "notes": "Use official enquiry for enrolment purposes; source-specific restrictions in library GIS index; no blanket licence.",
+      "coverage": "national",
+      "approval": null
+    },
+    {
+      "source_id": "acara",
+      "organisation": "ACARA",
+      "title": "My School",
+      "url": "https://www.acara.edu.au/reporting/my-school-website",
+      "terms_or_guidance_url": "https://www.acara.edu.au/contact-us/acara-data-access",
+      "rights_status": "REVIEW_REQUIRED",
+      "notes": "School data access and terms vary; ICSEA is not academic ranking. No student-level records.",
+      "coverage": "national",
+      "approval": null
+    },
+    {
+      "source_id": "cotality",
+      "organisation": "Cotality",
+      "title": "2025 school catchment premiums research",
+      "url": "https://www.cotality.com/au/insights/articles/families-pay-six-figure-premiums-to-secure-homes-in-top-public-school-catchment-zones",
+      "terms_or_guidance_url": null,
+      "rights_status": "LINK_ONLY",
+      "notes": "Commercial research record and link; no full text, charts or underlying proprietary data copying.",
+      "coverage": "NSW,VIC",
+      "approval": null
+    },
+    {
+      "source_id": "domain",
+      "organisation": "Domain",
+      "title": "Market research",
+      "url": "https://www.domain.com.au/research/",
+      "terms_or_guidance_url": null,
+      "rights_status": "LINK_ONLY",
+      "notes": "Commercial research reading link only; terms and permitted use must be independently checked before any collection.",
+      "coverage": "national",
+      "approval": null
+    }
+  ],
+  "related_library_source_catalogues": [
+    "../../reader/australia-school-zones-enrolment-sources.html",
+    "../../reader/australia-school-zone-maps-gis-data.html"
+  ]
+}

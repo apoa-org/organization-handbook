@@ -1,0 +1,1201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APOA property research packet V0.1",
+  "description": "Research intake contract, not authorisation to collect. Only synthetic examples may be committed to the public repository; real records require approved access-controlled storage and source-specific rights. Omit unknown fields; never invent missing data.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "packet_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "mode": {
+      "enum": [
+        "synthetic",
+        "approved_private",
+        "public_cleared"
+      ]
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subjects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "subject_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subject_type": {
+            "enum": [
+              "property",
+              "address",
+              "parcel",
+              "region",
+              "school"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "enum": [
+              "VIC",
+              "NSW",
+              "QLD",
+              "WA",
+              "SA",
+              "TAS",
+              "ACT",
+              "NT"
+            ]
+          }
+        },
+        "required": [
+          "subject_id",
+          "subject_type",
+          "label",
+          "state"
+        ]
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/observation"
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "packet_id",
+    "created_at",
+    "mode",
+    "purpose",
+    "subjects",
+    "observations",
+    "open_questions"
+  ],
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "source_published_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "effective_from": {
+          "type": "string",
+          "format": "date"
+        },
+        "effective_to": {
+          "type": "string",
+          "format": "date"
+        },
+        "review_state": {
+          "enum": [
+            "unverified",
+            "verified",
+            "contested",
+            "superseded"
+          ]
+        },
+        "rights_scope": {
+          "enum": [
+            "synthetic_only",
+            "approved_private",
+            "public_cleared"
+          ]
+        },
+        "rights_approval_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "supersedes_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "source_ref",
+        "observed_at",
+        "review_state",
+        "rights_scope",
+        "rights_approval_ref"
+      ]
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "observation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "address",
+            "property_attributes",
+            "parcel_link",
+            "market_event",
+            "valuation",
+            "school_relationship",
+            "region_membership",
+            "region_metric",
+            "planning_observation",
+            "amenity_observation",
+            "cost_scenario",
+            "research_note"
+          ]
+        },
+        "data": {
+          "type": "object"
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        }
+      },
+      "required": [
+        "observation_id",
+        "subject_id",
+        "kind",
+        "data",
+        "provenance"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "address"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/address"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "property_attributes"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/property_attributes"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "parcel_link"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/parcel_link"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "market_event"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/market_event"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "valuation"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/valuation"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "school_relationship"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/school_relationship"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "region_membership"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/region_membership"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "region_metric"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/region_metric"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "planning_observation"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/planning_observation"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "amenity_observation"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/amenity_observation"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "cost_scenario"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/cost_scenario"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "research_note"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/research_note"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "address": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "address_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display_address": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "enum": [
+            "VIC",
+            "NSW",
+            "QLD",
+            "WA",
+            "SA",
+            "TAS",
+            "ACT",
+            "NT"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "street_number": {
+          "type": "string",
+          "minLength": 1
+        },
+        "street_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locality": {
+          "type": "string",
+          "minLength": 1
+        },
+        "postcode": {
+          "type": "string",
+          "pattern": "^[0-9]{4}$"
+        },
+        "gnaf_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "longitude": {
+          "type": "number",
+          "minimum": 112,
+          "maximum": 160
+        },
+        "latitude": {
+          "type": "number",
+          "minimum": -45,
+          "maximum": -9
+        },
+        "crs": {
+          "type": "string",
+          "minLength": 1
+        },
+        "precision": {
+          "enum": [
+            "address",
+            "parcel",
+            "street",
+            "locality",
+            "unknown"
+          ]
+        },
+        "address_role": {
+          "enum": [
+            "primary",
+            "secondary",
+            "former",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "address_id",
+        "display_address",
+        "state",
+        "precision"
+      ]
+    },
+    "property_attributes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "dwelling_type": {
+          "enum": [
+            "house",
+            "unit",
+            "townhouse",
+            "vacant_land",
+            "other",
+            "unknown"
+          ]
+        },
+        "bedrooms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bathrooms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "car_spaces": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "land_area_m2": {
+          "type": "number",
+          "minimum": 0
+        },
+        "building_area_m2": {
+          "type": "number",
+          "minimum": 0
+        },
+        "built_year": {
+          "type": "integer",
+          "minimum": 1700,
+          "maximum": 2200
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "dwelling_type"
+      ]
+    },
+    "parcel_link": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "parcel_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "enum": [
+            "VIC",
+            "NSW",
+            "QLD",
+            "WA",
+            "SA",
+            "TAS",
+            "ACT",
+            "NT"
+          ]
+        },
+        "lot": {
+          "type": "string",
+          "minLength": 1
+        },
+        "plan": {
+          "type": "string",
+          "minLength": 1
+        },
+        "external_parcel_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationship": {
+          "enum": [
+            "whole",
+            "part",
+            "shared",
+            "former",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "parcel_id",
+        "state",
+        "relationship"
+      ]
+    },
+    "market_event": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "event_type": {
+          "enum": [
+            "sale",
+            "sale_listing",
+            "lease",
+            "rent_listing",
+            "withdrawal",
+            "auction_result"
+          ]
+        },
+        "event_date": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date_precision": {
+          "enum": [
+            "day",
+            "month",
+            "year",
+            "unknown"
+          ]
+        },
+        "contract_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "settlement_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "amount": {
+          "type": "number",
+          "minimum": 0
+        },
+        "amount_low": {
+          "type": "number",
+          "minimum": 0
+        },
+        "amount_high": {
+          "type": "number",
+          "minimum": 0
+        },
+        "price_status": {
+          "enum": [
+            "disclosed",
+            "undisclosed",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "currency": {
+          "enum": [
+            "AUD"
+          ]
+        },
+        "price_basis": {
+          "enum": [
+            "actual_sale",
+            "asking_sale",
+            "actual_rent",
+            "asking_rent",
+            "auction_bid",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "rent_period": {
+          "enum": [
+            "week",
+            "month",
+            "year"
+          ]
+        },
+        "transaction_scope": {
+          "enum": [
+            "whole_property",
+            "unit",
+            "land_only",
+            "multiple_properties",
+            "unknown"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "arms_length": {
+          "enum": [
+            "yes",
+            "no",
+            "unknown"
+          ]
+        },
+        "external_event_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "event_type",
+        "date_precision",
+        "price_status",
+        "price_basis",
+        "transaction_scope"
+      ]
+    },
+    "valuation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "valuation_type": {
+          "enum": [
+            "market_estimate",
+            "avm",
+            "bank",
+            "statutory_land",
+            "other"
+          ]
+        },
+        "valuation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "amount": {
+          "type": "number",
+          "minimum": 0
+        },
+        "amount_low": {
+          "type": "number",
+          "minimum": 0
+        },
+        "amount_high": {
+          "type": "number",
+          "minimum": 0
+        },
+        "currency": {
+          "enum": [
+            "AUD"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "valuation_type",
+        "valuation_date",
+        "currency"
+      ]
+    },
+    "school_relationship": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "school_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "school_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "campus_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "enum": [
+            "VIC",
+            "NSW",
+            "QLD",
+            "WA",
+            "SA",
+            "TAS",
+            "ACT",
+            "NT"
+          ]
+        },
+        "enrolment_year": {
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2200
+        },
+        "year_level": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationship": {
+          "enum": [
+            "zoned",
+            "nearby",
+            "shared",
+            "uncertain",
+            "no_designated_zone",
+            "not_applicable"
+          ]
+        },
+        "boundary_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification_method": {
+          "enum": [
+            "official_address_tool",
+            "licensed_spatial_match",
+            "school_confirmation",
+            "other",
+            "unknown"
+          ]
+        },
+        "distance_km": {
+          "type": "number",
+          "minimum": 0
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "school_id",
+        "state",
+        "enrolment_year",
+        "year_level",
+        "relationship",
+        "verification_method"
+      ]
+    },
+    "region_membership": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_type": {
+          "enum": [
+            "locality",
+            "postcode",
+            "LGA",
+            "SAL",
+            "SA2",
+            "other"
+          ]
+        },
+        "region_code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "boundary_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "enum": [
+            "official_address",
+            "licensed_spatial_match",
+            "correspondence",
+            "other",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "region_id",
+        "region_type",
+        "region_name",
+        "boundary_version",
+        "method"
+      ]
+    },
+    "region_metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_type": {
+          "enum": [
+            "locality",
+            "postcode",
+            "LGA",
+            "SAL",
+            "SA2",
+            "school_catchment",
+            "other"
+          ]
+        },
+        "region_code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "boundary_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metric": {
+          "enum": [
+            "median_sale_price",
+            "median_rent",
+            "sales_count",
+            "population",
+            "vacancy_rate",
+            "other"
+          ]
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "period_start": {
+          "type": "string",
+          "format": "date"
+        },
+        "period_end": {
+          "type": "string",
+          "format": "date"
+        },
+        "dwelling_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sample_size": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "region_id",
+        "region_type",
+        "region_name",
+        "boundary_version",
+        "metric",
+        "value",
+        "unit",
+        "period_start",
+        "period_end",
+        "definition"
+      ]
+    },
+    "planning_observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "feature_type": {
+          "enum": [
+            "planning_zone",
+            "planning_overlay",
+            "flood",
+            "bushfire",
+            "heritage",
+            "land_use",
+            "other"
+          ]
+        },
+        "feature_code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "feature_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result": {
+          "enum": [
+            "present",
+            "not_detected_in_source",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "dataset_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "feature_type",
+        "result",
+        "dataset_version"
+      ]
+    },
+    "amenity_observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "amenity_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "amenity_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "distance_km": {
+          "type": "number",
+          "minimum": 0
+        },
+        "travel_minutes": {
+          "type": "number",
+          "minimum": 0
+        },
+        "method": {
+          "enum": [
+            "straight_line",
+            "route",
+            "official_description",
+            "unknown"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "amenity_type",
+        "method"
+      ]
+    },
+    "cost_scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "scenario_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assumption_only": {
+          "const": true
+        },
+        "purchase_price": {
+          "type": "number",
+          "minimum": 0
+        },
+        "weekly_rent": {
+          "type": "number",
+          "minimum": 0
+        },
+        "annual_costs": {
+          "type": "number",
+          "minimum": 0
+        },
+        "interest_rate_percent": {
+          "type": "number",
+          "minimum": 0
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "scenario_label",
+        "assumption_only"
+      ]
+    },
+    "research_note": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "open_questions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "topic",
+        "note"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "synthetic"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "observations": {
+            "items": {
+              "properties": {
+                "provenance": {
+                  "properties": {
+                    "rights_scope": {
+                      "const": "synthetic_only"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "public_cleared"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "observations": {
+            "items": {
+              "properties": {
+                "provenance": {
+                  "properties": {
+                    "rights_scope": {
+                      "const": "public_cleared"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

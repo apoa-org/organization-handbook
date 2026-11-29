@@ -1,0 +1,170 @@
+{
+  "schema_version": "0.1",
+  "packet_id": "DEMO-PACKET-001",
+  "created_at": "2026-11-30",
+  "mode": "synthetic",
+  "purpose": "虚构教学案例：测试同一房产历史、挂牌与成交区别，以及按年份记录学区关系。并非任何真实房屋或学校。",
+  "subjects": [
+    {
+      "subject_id": "DEMO-PROP-001",
+      "subject_type": "property",
+      "label": "虚构房产 A（无真实门牌）",
+      "state": "VIC"
+    },
+    {
+      "subject_id": "DEMO-REGION-001",
+      "subject_type": "region",
+      "label": "虚构统计区域 A",
+      "state": "VIC"
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "DEMO-OBS-001",
+      "subject_id": "DEMO-PROP-001",
+      "kind": "property_attributes",
+      "data": {
+        "dwelling_type": "house",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "car_spaces": 1,
+        "land_area_m2": 600
+      },
+      "provenance": {
+        "source_id": "synthetic-demo",
+        "source_ref": "fictional test data only",
+        "observed_at": "2026-11-30",
+        "review_state": "verified",
+        "rights_scope": "synthetic_only",
+        "rights_approval_ref": "synthetic-test-no-real-records"
+      }
+    },
+    {
+      "observation_id": "DEMO-OBS-002",
+      "subject_id": "DEMO-PROP-001",
+      "kind": "market_event",
+      "data": {
+        "event_type": "sale",
+        "event_date": "2016-08",
+        "date_precision": "month",
+        "amount": 720000,
+        "price_status": "disclosed",
+        "currency": "AUD",
+        "price_basis": "actual_sale",
+        "transaction_scope": "whole_property",
+        "arms_length": "unknown"
+      },
+      "provenance": {
+        "source_id": "synthetic-demo",
+        "source_ref": "fictional test data only",
+        "observed_at": "2026-11-30",
+        "review_state": "verified",
+        "rights_scope": "synthetic_only",
+        "rights_approval_ref": "synthetic-test-no-real-records"
+      }
+    },
+    {
+      "observation_id": "DEMO-OBS-003",
+      "subject_id": "DEMO-PROP-001",
+      "kind": "market_event",
+      "data": {
+        "event_type": "sale_listing",
+        "event_date": "2026-11",
+        "date_precision": "month",
+        "amount_low": 1050000,
+        "amount_high": 1150000,
+        "price_status": "disclosed",
+        "currency": "AUD",
+        "price_basis": "asking_sale",
+        "transaction_scope": "whole_property"
+      },
+      "provenance": {
+        "source_id": "synthetic-demo",
+        "source_ref": "fictional test data only",
+        "observed_at": "2026-11-30",
+        "review_state": "verified",
+        "rights_scope": "synthetic_only",
+        "rights_approval_ref": "synthetic-test-no-real-records"
+      }
+    },
+    {
+      "observation_id": "DEMO-OBS-004",
+      "subject_id": "DEMO-PROP-001",
+      "kind": "school_relationship",
+      "data": {
+        "school_id": "DEMO-SCHOOL-A",
+        "school_name": "虚构学校 A",
+        "state": "VIC",
+        "enrolment_year": 2026,
+        "year_level": "Year 7",
+        "relationship": "uncertain",
+        "verification_method": "unknown",
+        "notes": "无真实地理数据；仅演示年度及待核对状态。"
+      },
+      "provenance": {
+        "source_id": "synthetic-demo",
+        "source_ref": "fictional test data only",
+        "observed_at": "2026-11-30",
+        "review_state": "verified",
+        "rights_scope": "synthetic_only",
+        "rights_approval_ref": "synthetic-test-no-real-records"
+      }
+    },
+    {
+      "observation_id": "DEMO-OBS-005",
+      "subject_id": "DEMO-PROP-001",
+      "kind": "school_relationship",
+      "data": {
+        "school_id": "DEMO-SCHOOL-A",
+        "school_name": "虚构学校 A",
+        "state": "VIC",
+        "enrolment_year": 2027,
+        "year_level": "Year 7",
+        "relationship": "uncertain",
+        "verification_method": "unknown",
+        "notes": "第二年度单独记录，不能自动继承上一年资格。"
+      },
+      "provenance": {
+        "source_id": "synthetic-demo",
+        "source_ref": "fictional test data only",
+        "observed_at": "2026-11-30",
+        "review_state": "verified",
+        "rights_scope": "synthetic_only",
+        "rights_approval_ref": "synthetic-test-no-real-records"
+      }
+    },
+    {
+      "observation_id": "DEMO-OBS-006",
+      "subject_id": "DEMO-REGION-001",
+      "kind": "region_metric",
+      "data": {
+        "region_id": "DEMO-REGION-001",
+        "region_type": "SAL",
+        "region_code": "DEMO",
+        "region_name": "虚构区域",
+        "boundary_version": "SYNTHETIC-2026",
+        "metric": "median_sale_price",
+        "value": 900000,
+        "unit": "AUD",
+        "period_start": "2026-01-01",
+        "period_end": "2026-06-30",
+        "dwelling_type": "house",
+        "sample_size": 30,
+        "definition": "合成测试值，无真实统计意义"
+      },
+      "provenance": {
+        "source_id": "synthetic-demo",
+        "source_ref": "fictional test data only",
+        "observed_at": "2026-11-30",
+        "review_state": "verified",
+        "rights_scope": "synthetic_only",
+        "rights_approval_ref": "synthetic-test-no-real-records"
+      }
+    }
+  ],
+  "open_questions": [
+    "真实房产数据来源与存储位置未获批准。",
+    "学区官方关系待核对；不得把示例当成入学结论。",
+    "未披露的最新成交价不能替换为挂牌区间。"
+  ]
+}
