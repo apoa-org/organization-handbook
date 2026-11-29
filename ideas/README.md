@@ -10,6 +10,7 @@
 
 | 想法 | 当前状态 | 一句话说明 |
 | --- | --- | --- |
+| [APOA 房产数据与社区研究合作｜Property Data & Community Research Partnerships](apoa-property-data-research-partnerships.md) | 💡 待志愿者讨论，尚未立项 | 结合合法授权房产数据、学术研究与自愿社群调查，探索联合研究及双语知识出版。 |
 | [APOA 房产折旧与估值专题讲座及专业服务合作试点](apoa-property-depreciation-valuation-seminar.md) | 📝 筹备讨论中，争取2026年12月举办；日期及讲师待确认 | 专业讲座结合线上直播，直接开放报名、登记服务意向，探索非独家专业服务合作与合理透明佣金。 |
 | [APOA 房主思享会｜房产投资、市场与政策茶叙](property-owners-roundtable.md) | 💡 活动构想，参与方式已有初步共识，尚未立项 | 少数有经验的嘉宾主谈，群友自愿报名并互动；形成研究议题，再开展线上调查，逐步培育核心智囊力量。 |
 | [APOA 2026 澳洲房主社区观察白皮书｜研究与政策报告构想](apoa-2026-community-insights-policy-report.md) | 💡 策划案 V0.1，待志愿者讨论，尚未立项 | 基于已归档的房主社区讨论进行统计、匿名案例研究与政策核查，探索形成年度研究报告及面向政府的专题意见书。 |
