@@ -125,4 +125,14 @@ Bunnings 也有面向实际本地项目的 Community Grants 计划。具体轮�
 [^community]: [Bunnings — In Our Community：社区支持、Sausage Sizzle 与 DIY Workshops](https://www.bunnings.com.au/about-us/in-our-community)。
 [^grants]: [Bunnings — Community Grants Program](https://www.bunnings.com.au/campaign/community-grants-program)。
 
+
+## 八、基金雷达跟进（2026-11-29）
+
+- [Community Grants](https://www.bunnings.com.au/campaign/community-grants-program)：关注可能于 2027 年 1 月开放的下一轮，具体日期及额度待官方核实。
+- [Safer Places](https://www.bunnings.com.au/campaign/saferplaces)：关注下一轮开放及社区安全教育项目资格。
+- [Local Community Support](https://www.bunnings.com.au/about-us/in-our-community)：向当地门店咨询物资、工具及活动支持。
+- [申请平台](https://bunnings.smartygrants.com.au/)。
+
+拟探索双语社区家居安全与 DIY 公益教育项目；尚未立项或确认资格。基金雷达已登记上述渠道，持续核实官方信息；内部申请记录另行管理。
+
 [返回 APOA Ideas 想法收集箱](README.md)
