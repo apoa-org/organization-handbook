@@ -13,6 +13,7 @@ APOA 社区图书馆是一个逐步积累、面向公众开放的学习资料项
 ### 公开阅读站点与书架
 
 - [APOA 社区图书馆首页](https://apoa-org.github.io/organization-handbook/) — 中文优先的公开阅读空间，无需 GitHub 账户。
+- [《澳洲房主故事与案例｜APOA 19》](https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html) — 2026-12-01 新书，首辑22则主题条目（19则房主与社区主题及3则外部案例），按主题链接官网与现有馆藏；持续增补、同一案例不复制全文。
 - [完整书架](https://apoa-org.github.io/organization-handbook/bookshelf.html) — 收录志愿者故事、社区知识、非营利治理、维州志愿服务研究报告中文解读，以及 AI 应用知识等馆藏。
 - [《澳洲房主保险与风险管理｜APOA 14》](https://apoa-org.github.io/organization-handbook/book-property-insurance-risk-management.html) — 2026-11-19 首篇上架：匿名真实火灾情境、建筑与房主保险、Loss of Rent、警方调查、理赔与贷款现金流。
 - [《房主安全与风险应对｜APOA 13》](https://apoa-org.github.io/organization-handbook/book-property-security-crime-response.html) — 11 月 19 日首篇上架：咖啡店入室盗窃、CCTV、报警、狗的威慑与商业保险；下一篇拟写《监控、狗和警察，哪个更有用？》。
