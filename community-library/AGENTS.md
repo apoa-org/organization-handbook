@@ -74,7 +74,8 @@
 https://github.com/Kitty52u/APOA-web/blob/main/docs/editorial/chatgpt-wordpress-facebook-publishing-v1.md
 
 - 官网由 Hostinger 上的 WordPress 承载，通过已连接的 **Jetpack → WordPress.com MCP** 创建、核验、发布中英文独立文章；语言、互链和 Rank Math 元数据用通用 content-items 接口核验。
-- Facebook 目前通过 **Metricool** 处理，和官网发布分开确认；排期 PENDING 不等于 PUBLISHED。
+- **2026-12-04 用户明确决定：** 官网默认中英文各一篇；Facebook 默认仅一条英文导语帖链接英文官网，由小肖 / Codex Computer Use 直接在已授权 APOA 官方主页发布。Metricool 已停用：不调用、不排期、不自动回退。不能使用 Computer Use 则明确阻塞，不擅自开启其他分发。发布前检查重复内容和错误历史排期，发布后返回实际公开 URL 与真实状态；草稿、处理中或已排期都不算已公开。
+- 图片统一真实 JPEG 编码、`.jpg` 和 `image/jpeg`，禁止只改扩展名；逐篇核对双语特色图、OG、来源使用权、alt 与图注。新闻正文用对应官方原照；合成主图不得 AI 改真人面貌。完整规则：https://github.com/Kitty52u/APOA-web/blob/main/docs/editorial/facebook-computer-use-policy-2026-12-04.md 。旧 Metricool 操作已废止；本次记录日期为2026-12-04，不据此宣称12月1日已提交。
 - 禁止未经批准自动从图书馆推送其他渠道；不把“邮件通知一律禁止／Jetpack 自动社交永久关闭”写作 APOA 既定规则。
 - 新聊天必须实际读取对应规则并取得所需插件授权；仅有 GitHub 链接不构成发布许可。
 
@@ -85,3 +86,4 @@ https://github.com/Kitty52u/APOA-web/blob/main/docs/editorial/chatgpt-wordpress-
 ## 9. 维护说明
 
 本文件是**编辑工作约定**，不是法律文件或 APOA 正式治理政策。新对话不会自动获得所有历史上下文；请提供本文件链接及具体写作题目。若将来图书馆迁入独立仓库，应同步迁移并更新此文件中的路径与发布规则。
+
