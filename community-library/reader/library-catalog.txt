@@ -1,0 +1,416 @@
+# APOA 社区图书馆｜AI 馆藏目录
+更新：2026-12-06 · 来源：公开完整书架 · 33 本馆藏（其中 APOA 21–34 为14本规划型电子书）
+首页：https://apoa-org.github.io/organization-handbook/
+书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
+用途：供 AI 和志愿者快速浏览、去重与提出补充建议。不需展开网页。APOA 21–34 列出全部184个待研究选题；早期馆藏列出书架已经展示的阅读条目，详细规划请点入各书目录。已有链接不一定是完整章节正文（也可能为导读、索引或研究资料），按页面原状态理解。
+请先检查同题或近似主题，再建议新章节或新书；不编造事实、数据或来源。选题建议不等于核实，不得未经授权修改仓库。
+
+## APOA 01｜社区里的温暖故事
+状态：6 篇文章 · 人物故事
+阅读入口：https://apoa-org.github.io/organization-handbook/book-volunteer-stories.html
+- Jessica：一场书展的温暖细节 — https://apoa-org.github.io/organization-handbook/story-jessica.html
+- Parminder：病床上的线上瑜伽课 — https://apoa-org.github.io/organization-handbook/story-parminder.html
+- Therese：在商场被认出来的那一天 — https://apoa-org.github.io/organization-handbook/story-therese.html
+- Jack：穿上橙色制服后的故事 — https://apoa-org.github.io/organization-handbook/story-jack.html
+- Mariyam：从不敢开口到带领团队 — https://apoa-org.github.io/organization-handbook/story-mariyam.html
+- Sheryl：走进英语课堂 — https://apoa-org.github.io/organization-handbook/story-sheryl.html
+
+## APOA 02｜一起认识社区与志愿服务
+状态：10 篇文章 · 社区知识
+阅读入口：https://apoa-org.github.io/organization-handbook/book-community-notes.html
+- 加了微信群，就是正式会员了吗？ — https://apoa-org.github.io/organization-handbook/apoa-membership-types-verified-volunteer-voting-rights.html
+- 原来租客也有自己的组织？认识 Tenants Victoria — https://apoa-org.github.io/organization-handbook/tenants-victoria-nfp-renters-advocacy.html
+- 原来 Council 不一定是政府？认识澳洲房地产委员会 — https://apoa-org.github.io/organization-handbook/property-council-australia-nfp-industry-association.html
+- 一张图，看懂 APOA 正在做些什么 — https://apoa-org.github.io/organization-handbook/community-growth-map.html
+- 选举在即：投票是选择，参与是日常 — https://apoa-org.github.io/organization-handbook/election-voting-and-public-participation-victoria.html
+- 志愿者岗位：不是分配任务，而是共同确认 — https://apoa-org.github.io/organization-handbook/volunteer-role-agreement.html
+- 志愿服务全国标准 · 第一章 — https://apoa-org.github.io/organization-handbook/volunteer-standard-01.html
+- 志愿者参与金字塔 — https://apoa-org.github.io/organization-handbook/engagement-pyramid.html
+- 什么是志愿服务？ — https://apoa-org.github.io/organization-handbook/what-is-volunteering.html
+- 什么是非营利组织？ — https://apoa-org.github.io/organization-handbook/what-is-nfp.html
+
+## APOA 03｜把社区组织经营得更好
+状态：9 篇文章 · 组织治理
+阅读入口：https://apoa-org.github.io/organization-handbook/book-governance-notes.html
+- 非营利组织治理八项原则 — https://apoa-org.github.io/organization-handbook/nfp-governance.html
+- 1. 宗旨、愿景与战略 — https://apoa-org.github.io/organization-handbook/governance-principle-01.html
+- 2. 角色与职责 — https://apoa-org.github.io/organization-handbook/governance-principle-02.html
+- 3. 董事会组成与有效性 — https://apoa-org.github.io/organization-handbook/governance-principle-03.html
+- 4. 风险管理 — https://apoa-org.github.io/organization-handbook/governance-principle-04.html
+- 5. 绩效与问责 — https://apoa-org.github.io/organization-handbook/governance-principle-05.html
+- 6. 利益相关者 — https://apoa-org.github.io/organization-handbook/governance-principle-06.html
+- 7. 可持续性 — https://apoa-org.github.io/organization-handbook/governance-principle-07.html
+- 8. 组织文化 — https://apoa-org.github.io/organization-handbook/governance-principle-08.html
+
+## APOA 04｜2025年维多利亚州志愿服务状况报告
+状态：6 个阅读部分 · 中文解读持续完善
+阅读入口：https://apoa-org.github.io/organization-handbook/victoria-volunteering-2025-book.html
+- 导读｜重新认识志愿服务 — https://apoa-org.github.io/organization-handbook/victoria-volunteering-2025-01.html
+- 第一章｜维州人如何参与志愿服务？ — https://apoa-org.github.io/organization-handbook/victoria-volunteering-2025-02.html
+- 第二章｜不同人群的参与经验 — https://apoa-org.github.io/organization-handbook/victoria-volunteering-2025-03.html
+- 第三章｜志愿服务组织面临什么挑战？ — https://apoa-org.github.io/organization-handbook/victoria-volunteering-2025-04.html
+- 第四章｜研究发现与未来启示 — https://apoa-org.github.io/organization-handbook/victoria-volunteering-2025-05.html
+- 结语与附录｜如何正确阅读数据？ — https://apoa-org.github.io/organization-handbook/victoria-volunteering-2025-06.html
+
+## APOA 05｜IT / AI 应用知识｜数字生活与 AI 实践
+状态：9 篇文章 · 10 项原始资料入口
+阅读入口：https://apoa-org.github.io/organization-handbook/ai-github-library-guide.html
+- 第一篇｜不会编程，也能和 AI 一起建设数字图书馆 — https://apoa-org.github.io/organization-handbook/ai-github-library-guide.html
+- 第二篇｜芝麻开门！数字图书馆开始藏宝了 — https://apoa-org.github.io/organization-handbook/ai-digital-library-treasures.html
+- 第三篇｜APOA 专业志愿者 GPT 写作与图书馆出版指南 — https://apoa-org.github.io/organization-handbook/professional-volunteer-gpt-library-publishing.html
+- 第四篇｜我和 AI 一起误判了一场 SOS — https://apoa-org.github.io/organization-handbook/ai-sos-pest-control-misreading.html
+- 第五篇｜手机真的在偷听吗？怎样不被算法牵着走？ — https://apoa-org.github.io/organization-handbook/information-cocoon-cognitive-bias-ai.html
+- 第六篇｜一张平面图，AI 差点把奶奶房设计成了日式度假屋！ — https://apoa-org.github.io/organization-handbook/ai-granny-flat-home-design.html
+- 第七篇｜AI 为什么会一本正经地胡说八道？ — https://apoa-org.github.io/organization-handbook/ai-hallucinations-confidently-wrong.html
+- 第八篇｜APOA 编辑志愿者｜用 ChatGPT 直接向官网发稿 — https://apoa-org.github.io/organization-handbook/chatgpt-wordpress-publishing-guide.html
+- 第九篇｜我在花园晒太阳，Dot 帮我追回了六百多澳元 — https://apoa-org.github.io/organization-handbook/homeowner-ai-insurance-refund.html
+- 原始资料索引｜AI 智能体、工具连接与安全治理（10 项） — https://apoa-org.github.io/organization-handbook/ai-agent-technology-sources.html
+
+## APOA 06｜澳洲房产法律与纠纷
+状态：5 篇文章 + 全国法规资料索引
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-law.html
+- 维州 Rooming House 真的可以免地税吗？ — https://apoa-org.github.io/organization-handbook/rooming-house-land-tax-exemption.html
+- 住宅租赁法导读｜一本叫“1997”的法律，为什么今天还在更新？ — https://apoa-org.github.io/organization-handbook/residential-tenancies-act-introduction.html
+- 住宅租赁法第二篇｜租赁法，不只是租客要读 — https://apoa-org.github.io/organization-handbook/residential-tenancies-rights-both-sides.html
+- 全国附录｜出租房最低标准与安全检测：22项官方来源 — https://apoa-org.github.io/organization-handbook/australia-rental-standards-safety-sources.html
+- 房子很重要，但生活比一场官司更重要 — https://apoa-org.github.io/organization-handbook/property-disputes-wellbeing-and-support.html
+- 去 NCAT / VCAT 之前，房主先弄清楚这六件事 — https://apoa-org.github.io/organization-handbook/ncat-vcat-property-dispute-hearing-preparation.html
+
+## APOA 07｜澳大利亚退休与资产传承
+状态：1 篇资料索引 · 55 个机构原站入口
+阅读入口：https://apoa-org.github.io/organization-handbook/book-retirement-estate.html
+- 澳大利亚退休与资产传承｜官方资料索引 — https://apoa-org.github.io/organization-handbook/retirement-estate-official-sources.html
+
+## APOA 08｜澳洲房主防欺诈手册
+状态：1 篇导读 · 1 篇短信识别指南 · 17 个资料入口
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-fraud-prevention.html
+- 导读｜买房之前，先上一堂反诈课 — https://apoa-org.github.io/organization-handbook/property-fraud-prevention-introduction.html
+- 首批权威资料索引｜17 项原始资料入口 — https://apoa-org.github.io/organization-handbook/property-fraud-prevention-sources.html
+- 收到诈骗短信，先别急着点：四张图教你识别 — https://apoa-org.github.io/organization-handbook/scam-sms-four-examples-checklist.html
+
+## APOA 09｜澳洲住宅出租与管理
+状态：5 篇文章 · 出租管理实务与涨租计算器
+阅读入口：https://apoa-org.github.io/organization-handbook/book-homeownership-management.html
+- 一笔房租，怎样变成房主的现金流？ — https://apoa-org.github.io/organization-handbook/rental-cash-flow-how-rent-reaches-owner.html
+- 房主怎样看懂 Rental Statement？ — https://apoa-org.github.io/organization-handbook/rental-statement-how-to-read.html
+- 涨租金，到底是谁说了算？ — https://apoa-org.github.io/organization-handbook/rental-rent-increase-victoria.html
+- 每周涨租10澳元，到底能多赚多少钱？ — https://apoa-org.github.io/organization-handbook/rental-rent-review-cost-calculator.html
+- 租客退房没打扫干净，房主需要亲自上庭吗？ — https://apoa-org.github.io/organization-handbook/victoria-rental-moveout-manager-insurance.html
+
+## APOA 10｜房屋维护与居住安全
+状态：《澳洲房主生存手册》· 6 篇房屋维护与生活知识
+阅读入口：https://apoa-org.github.io/organization-handbook/book-home-maintenance.html
+- 女儿生日，厨房里来了一位不速之客 — https://apoa-org.github.io/organization-handbook/possum-birthday-kitchen-wildlife-victoria.html
+- 蜜蜂住进窗框缝隙，怎么办？ — https://apoa-org.github.io/organization-handbook/bees-in-window-frame.html
+- 维州下冰雹，房子会怎样？ — https://apoa-org.github.io/organization-handbook/victoria-hail-home-safety.html
+- Gutter、Stormwater 和 Drain，到底有什么区别？ — https://apoa-org.github.io/organization-handbook/victoria-gutter-stormwater-drains.html
+- 在澳洲，会 DIY 是一种骄傲——但哪些活真能自己干？ — https://apoa-org.github.io/organization-handbook/victoria-home-diy-what-can-you-do.html
+- 水龙头滴水了，自己能修吗？ — https://apoa-org.github.io/organization-handbook/victoria-leaking-tap-diy-washer.html
+
+## APOA 11｜澳洲房产税务与折旧
+状态：土地税估值异议 · 折旧专题 · 卖房税务问答与试算器
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-depreciation.html
+- 新篇｜维州土地税｜如何核查土地估值并提出异议？ — https://apoa-org.github.io/organization-handbook/victoria-land-tax-valuation-objection.html
+- 新篇｜人在海外，卖掉澳洲的房子，到底要交多少税？ — https://apoa-org.github.io/organization-handbook/foreign-resident-home-sale-tax.html
+- 从房主的10年折旧报告问题开始：认识折旧、40年规则与CGT — https://apoa-org.github.io/organization-handbook/book-property-depreciation.html
+- 免费试算器 V0.1：Division 43 建筑折旧教学计算 — https://apoa-org.github.io/organization-handbook/property-depreciation-calculator.html
+
+## APOA 13｜房主安全与风险应对
+状态：房主与小生意安全 · 已上架首篇
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-security-crime-response.html
+- 监控拍下了蒙面人，店主却是第二天才知道 — https://apoa-org.github.io/organization-handbook/cafe-break-in-cctv-alerts-insurance.html
+
+## APOA 14｜澳洲房主保险与风险管理
+状态：1 篇文章 + 全国保险法规及 PDS 资料索引
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-insurance-risk-management.html
+- 投资房烧毁了，租金停了，房贷却不停 — https://apoa-org.github.io/organization-handbook/investment-property-fire-loss-of-rent-insurance.html
+- 原始资料索引｜联邦、六州及两领地、房东保险 PDS — https://apoa-org.github.io/organization-handbook/australia-property-insurance-sources.html
+
+## APOA 15｜澳洲买房手册
+状态：1 篇学习解读 + 4 项资料索引 + 1 项研究
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-buying-selling.html
+- 澳洲房子还没开工就能卖，买家的钱去了哪里？ — https://apoa-org.github.io/organization-handbook/off-the-plan-deposits-trust-accounts-china-australia.html
+- 澳洲公立学校学区与入学制度｜全国原始资料索引 — https://apoa-org.github.io/organization-handbook/australia-school-zones-enrolment-sources.html
+- 澳洲各州公立学校学区地图与地理数据索引 — https://apoa-org.github.io/organization-handbook/australia-school-zone-maps-gis-data.html
+- 热门公立学校学区的房价溢价与长期增长｜Cotality 2025 研究资料 — https://apoa-org.github.io/organization-handbook/cotality-school-catchment-housing-premiums-2025.html
+- 买带租约的房子｜全国原始资料索引（维州、昆州重点） — https://apoa-org.github.io/organization-handbook/victoria-tenanted-property-purchase-sources.html
+- 买房之前，把地图放大一点｜周边设施与风险调查资料索引 — https://apoa-org.github.io/organization-handbook/victoria-property-neighbourhood-due-diligence-sources.html
+
+## APOA 16｜澳洲房贷与房产投资
+状态：新书导读 · 官方工具与关联阅读
+阅读入口：https://apoa-org.github.io/organization-handbook/book-mortgage-investment.html
+- 导读｜先算三笔账，理解贷款与现金流 — https://apoa-org.github.io/organization-handbook/book-mortgage-investment.html
+
+## APOA 17｜在澳洲建房与装修
+状态：新书导读 · 官网案例与原始资料
+阅读入口：https://apoa-org.github.io/organization-handbook/book-building-renovation.html
+- 导读｜把报价变成可核查的预算 — https://apoa-org.github.io/organization-handbook/book-building-renovation.html
+
+## APOA 18｜澳洲公寓与共有物业
+状态：2 篇馆藏 · OC 费用与业主权益
+阅读入口：https://apoa-org.github.io/organization-handbook/book-strata-shared-property.html
+- 一年四千多澳元物业费，到底值不值？ — https://apoa-org.github.io/organization-handbook/townhouse-owners-corporation-fees.html
+- 买了公寓，谁在管理你的钱和投票权？（V0.1 待专业校订） — https://apoa-org.github.io/organization-handbook/strata-owners-corporation-owner-rights-aurora-888-collins.html
+
+## APOA 19｜澳洲房主故事与案例
+状态：澳洲房主生存手册 · 故事与案例集
+阅读入口：https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html
+- 税务与持有成本 · 3 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#tax
+- 出租管理与租赁纠纷 · 2 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#rentals
+- 保险与现金流 · 2 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#insurance
+- 房屋维护与居家趣事 · 4 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#maintenance
+- 建房、装修与奶奶房 · 3 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#building
+- 公寓、物业费与产权 · 3 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#ownership
+- 防诈骗、防盗与财产安全 · 2 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#safety
+- 外部案例与新闻解读 · 3 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#external
+
+## APOA 20｜澳洲卖房手册
+状态：1 篇正文 · 12 章与附录规划 · 8 项官方资料
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-selling.html
+- 导读、全书目录及首批官方资料 — https://apoa-org.github.io/organization-handbook/book-property-selling.html
+- 第06章｜带着租客卖，还是等空房再卖？ — https://apoa-org.github.io/organization-handbook/selling-tenanted-property.html
+
+## APOA 21｜名人与房产
+状态：趣味房产与居住文化 · 15 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-celebrity-property.html
+- 巴菲特的奥马哈自住房 · 待补充
+- 比尔·盖茨的科技住宅 · 待补充
+- 英国王室的住宅与地产：所有权和使用权有什么区别？ · 待补充
+- 名人退休后如何选择居住地 · 待补充
+- 富豪购买农场的故事 · 待补充
+- 马斯克曾宣布出售住宅的故事 · 待补充
+- 扎克伯格购买相邻住宅的故事 · 待补充
+- 成龙与古建筑保护 · 待补充
+- 爱因斯坦住过怎样的房子？ · 待补充
+- 莎士比亚置业的故事 · 待补充
+- 戴安娜王妃的童年故居 · 待补充
+- 澳大利亚历任总理的官邸与住所 · 待补充
+- 体育明星退役后的房产安排 · 待补充
+- 好莱坞与马里布住宅文化 · 待补充
+- 名人故居如何成为旅游景点？ · 待补充
+
+## APOA 22｜世界房产奇闻
+状态：趣味房产与居住文化 · 15 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-oddities.html
+- 世界上有哪些极窄住宅？ · 待补充
+- 一澳元或一欧元房屋：交易背后的条件 · 待补充
+- 地下住宅如何采光与通风？ · 待补充
+- 旧教堂、车站和水塔怎样变成住宅？ · 待补充
+- 漂浮住宅与水上建筑 · 待补充
+- 买下一座城堡的维护成本 · 待补充
+- 私人岛屿的居住与交易故事 · 待补充
+- 悬崖边的房子 · 待补充
+- 集装箱住宅 · 待补充
+- 住在树屋是什么体验？ · 待补充
+- 废弃飞机改造成住宅 · 待补充
+- 传说中的闹鬼房屋与交易 · 待补充
+- 轮子上的家 · 待补充
+- 一栋房子横跨两国的案例 · 待补充
+- 整座村庄挂牌出售的故事 · 待补充
+
+## APOA 23｜澳洲住房简史
+状态：趣味房产与居住文化 · 16 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-australian-housing-history.html
+- 淘金热时代的墨尔本预制铁皮房 · 待补充
+- 维多利亚式住宅与露台排屋 · 待补充
+- 澳洲战后住宅与郊区发展 · 待补充
+- 过去几十年的房价与收入怎样变化？ · 待补充
+- 澳洲后院的历史与变迁 · 待补充
+- 公寓与城市密度的演变 · 待补充
+- 早期欧洲移民的居所 · 待补充
+- 欧洲殖民之前澳洲原住民的多样居住方式 · 待补充
+- 澳洲红砖住宅的历史 · 待补充
+- California Bungalow 如何在澳洲流行？ · 待补充
+- 壁炉与取暖历史 · 待补充
+- 从室外厕所到室内卫生间 · 待补充
+- 四分之一英亩的郊区理想 · 待补充
+- 家用空调的普及历史 · 待补充
+- 奶奶房的发展历程 · 待补充
+- 从报纸到手机的卖房广告 · 待补充
+
+## APOA 24｜我们住的地方
+状态：趣味房产与居住文化 · 16 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-neighbourhood-stories.html
+- Box Hill 的华人移民与街区变迁 · 待补充
+- Glen Waverley 的地名与发展历史 · 待补充
+- McKinnon 的学校与街区故事 · 待补充
+- Brighton 的彩色海滩小屋 · 待补充
+- 澳洲街道与地名怎样命名？ · 待补充
+- 社区老照片：同一条街的过去与今天 · 待补充
+- Doncaster 的果园去了哪里？ · 待补充
+- Balwyn 的街区发展 · 待补充
+- Springvale 的多元移民 · 待补充
+- Richmond 工业区与住宅变迁 · 待补充
+- Carlton 的意大利移民与咖啡文化 · 待补充
+- 墨尔本 Chinatown 的历史变迁 · 待补充
+- Toorak 豪宅区如何形成？ · 待补充
+- 电车与沿线街区 · 待补充
+- 悉尼 Burwood 的街区故事 · 待补充
+- 黄金海岸的住宅城市发展 · 待补充
+
+## APOA 25｜房产与财富
+状态：趣味房产与居住文化 · 15 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-and-wealth.html
+- 澳洲家庭早年买房的真实账本 · 待补充
+- 房贷利率周期里的家庭故事 · 待补充
+- 长期持有房产的收益与成本 · 待补充
+- 买房、租房与家庭财富积累的不同路径 · 待补充
+- 房产传承与几代人的选择 · 待补充
+- 第一代华人移民的置业经历（真实案例征集） · 待补充
+- 1980年代家庭如何应对高利率？ · 待补充
+- 30年前买墨尔本住宅的历史情景测算 · 待补充
+- 日本房产泡沫破裂后的家庭 · 待补充
+- 美国次贷危机中的房主 · 待补充
+- 退休时卖掉大房子的选择 · 待补充
+- 祖屋与几代人的财富 · 待补充
+- 工薪家庭积累首付的真实案例 · 待补充
+- 商铺与住宅投资经历 · 待补充
+- 卖房后的回顾与反思 · 待补充
+
+## APOA 26｜有趣的居家生活
+状态：趣味房产与居住文化 · 16 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-home-life.html
+- 澳洲人的后院与花园 · 待补充
+- 周末 DIY 与家庭装修文化 · 待补充
+- 老房子的改造前后 · 待补充
+- 车库里的生活 · 待补充
+- 邻里之间的温暖故事 · 待补充
+- 群友花园与家居照片征集 · 待补充
+- 澳洲后院烧烤文化 · 待补充
+- 草坪情结从何而来？ · 待补充
+- 后院养鸡体验 · 待补充
+- 柠檬树与无花果树 · 待补充
+- 周末逛 Bunnings · 待补充
+- 搬家与 Garage Sale · 待补充
+- 路边旧家具去了哪里？ · 待补充
+- 圣诞住宅灯光秀 · 待补充
+- 人老了房子也老了：居家养老 · 待补充
+- 为猫狗改造住宅 · 待补充
+
+## APOA 27｜世界各地怎么住
+状态：趣味房产与居住文化 · 16 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-world-housing-culture.html
+- 日本空置住宅与乡村生活 · 待补充
+- 新加坡 HDB 组屋 · 待补充
+- 德国的租房文化 · 待补充
+- 荷兰的水上住宅生活 · 待补充
+- 英国的百年住宅 · 待补充
+- 中国与澳洲的买房观念差异 · 待补充
+- 香港小面积住宅与城市空间 · 待补充
+- 日本住宅的泡澡文化 · 待补充
+- 韩国全租制度（Jeonse） · 待补充
+- 北欧家庭怎样度过冬天？ · 待补充
+- 瑞士租房文化 · 待补充
+- 北京四合院 · 待补充
+- 上海石库门 · 待补充
+- 意大利小镇低价售房与社区复兴 · 待补充
+- 加拿大适应严寒的住宅 · 待补充
+- 泰国传统高脚屋 · 待补充
+
+## APOA 28｜房子里的经济学
+状态：趣味房产与居住文化 · 16 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-housing-economics.html
+- 为什么同一条街的房价差别很大？ · 待补充
+- 学区房溢价从哪里来？ · 待补充
+- 房价、收入与住房负担能力 · 待补充
+- 空置房的经济成本 · 待补充
+- 房屋面积、土地与城市密度 · 待补充
+- 买房和租房的机会成本 · 待补充
+- 建房成本为何不等于售价？ · 待补充
+- 为什么有些老房比新房贵？ · 待补充
+- 房价下跌时房租为何可能上涨？ · 待补充
+- 为什么空地也要花钱养着？ · 待补充
+- 卖房中介佣金如何形成？ · 待补充
+- 为什么银行愿意接受住宅抵押？ · 待补充
+- 新铁路可能怎样改变附近房价？ · 待补充
+- 人口少的地区为何也可能房价不低？ · 待补充
+- 装修十万一定增值十万吗？ · 待补充
+- 如果人人都有自住房，租房市场会怎样？ · 待补充
+
+## APOA 29｜房子的前世今生
+状态：趣味房产与居住文化 · 8 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-building-stories.html
+- 木结构、砖结构与钢结构住宅 · 待补充
+- 红砖与混凝土如何进入普通家庭？ · 待补充
+- 玻璃窗从奢侈品到日用品 · 待补充
+- 一扇门、一块地板的历史 · 待补充
+- 冬暖夏凉的房子 · 待补充
+- 屋顶形状与气候 · 待补充
+- 老房子节能改造 · 待补充
+- 拆掉的房子去了哪里？ · 待补充
+
+## APOA 30｜房产行业那些事
+状态：趣味房产与居住文化 · 9 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-industry-stories.html
+- 中介职业的历史 · 待补充
+- 拍卖师的一天 · 待补充
+- 估价师如何看房？ · 待补充
+- 建筑师如何设计一个家？ · 待补充
+- Builder 与各工种如何协作？ · 待补充
+- 物业经理的一天 · 待补充
+- 房产摄影怎样讲故事？ · 待补充
+- 房屋检查师在看什么？ · 待补充
+- 房产平台改变了什么？ · 待补充
+
+## APOA 31｜华人的澳洲安家史
+状态：趣味房产与居住文化 · 16 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-chinese-australian-home-stories.html
+- 淘金时代华人在澳洲怎样落脚？ · 待补充
+- 排华政策时期的华人居住史 · 待补充
+- 早期唐人街的商铺、会馆与住所 · 待补充
+- 不同年代的新移民第一次住在哪里？ · 待补充
+- 从留学生合租到成家 · 待补充
+- 我的澳洲第一套房：年份、价格、收入与首付（群友征集） · 待补充
+- 第一次参加澳洲房屋拍卖 · 待补充
+- 第一次装修与自己动手 · 待补充
+- 家庭如何选择街区与学校？ · 待补充
+- 一间商铺与一个家 · 待补充
+- 从自住房到投资房：不同家庭的选择 · 待补充
+- 搬家换房与跨城市生活 · 待补充
+- 两代人的买房观念 · 待补充
+- 退休、回乡与留在澳洲 · 待补充
+- 老照片、旧合同与当年房价（授权征集） · 待补充
+- 没有买房的家庭：租住、互助与归属感 · 待补充
+
+## APOA 32｜房产骗局与泡沫
+状态：趣味房产与居住文化 · 8 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-bubbles-fraud.html
+- 十九世纪墨尔本土地繁荣与崩跌 · 待补充
+- 佛罗里达1920年代土地投机史 · 待补充
+- 日本房地产泡沫形成与破裂 · 待补充
+- 美国次贷危机与住房金融 · 待补充
+- 爱尔兰房产繁荣与危机 · 待补充
+- 地图与现实的差距：土地销售骗局 · 待补充
+- 虚假房产投资承诺的公开案例 · 待补充
+- 泡沫之后的家庭、银行与城市 · 待补充
+
+## APOA 33｜未来我们怎么住
+状态：趣味房产与居住文化 · 9 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-future-housing.html
+- 3D打印住宅：现实与想象 · 待补充
+- 工厂造房与模块化建造 · 待补充
+- 零碳住宅与被动房 · 待补充
+- 智能家居能做什么？ · 待补充
+- 太阳能、电池与电动车怎样协作？ · 待补充
+- 应对洪水、高温与山火的住宅设计 · 待补充
+- 多代同堂与适老住宅 · 待补充
+- 共享居住与小型住宅 · 待补充
+- AI 与机器人可能怎样改变建筑？ · 待补充
+
+## APOA 34｜一座城市的诞生
+状态：趣味房产与居住文化 · 9 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-city-origins.html
+- 墨尔本 Hoddle Grid 如何形成？ · 待补充
+- 悉尼从港口到大都市 · 待补充
+- 堪培拉为什么成为首都？ · 待补充
+- 铁路如何改变城市？ · 待补充
+- 港口、工厂与工人住宅区 · 待补充
+- 向外扩张还是向上发展？ · 待补充
+- 公共住房与新城镇历史 · 待补充
+- 城市更新怎样改变社区？ · 待补充
+- 从卫星城到活动中心 · 待补充
+
+## 筹建方向（不计入33本）
+- 候选 12｜澳洲本地服务与小生意：持牌 Tradie、报价与发票、企业品牌、预约验收与售后、ABN及服务商核实。
+## 外部资料
+书架末尾另有法律法规、志愿服务标准与行业研究原始来源，请见：https://apoa-org.github.io/organization-handbook/bookshelf.html#external-sources
