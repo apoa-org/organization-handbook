@@ -1,9 +1,8 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-06 · 来源：公开完整书架 · 33 本馆藏（其中 APOA 21–34 为14本规划型电子书）
+更新：2026-12-06 · 47本馆藏 · 28本规划型电子书（12、21–47）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
-用途：供 AI 和志愿者快速浏览、去重与提出补充建议。不需展开网页。APOA 21–34 列出全部184个待研究选题；早期馆藏列出书架已经展示的阅读条目，详细规划请点入各书目录。已有链接不一定是完整章节正文（也可能为导读、索引或研究资料），按页面原状态理解。
-请先检查同题或近似主题，再建议新章节或新书；不编造事实、数据或来源。选题建议不等于核实，不得未经授权修改仓库。
+规划型电子书共 320 个待研究选题；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
 
 ## APOA 01｜社区里的温暖故事
 状态：6 篇文章 · 人物故事
@@ -114,6 +113,18 @@
 - 新篇｜人在海外，卖掉澳洲的房子，到底要交多少税？ — https://apoa-org.github.io/organization-handbook/foreign-resident-home-sale-tax.html
 - 从房主的10年折旧报告问题开始：认识折旧、40年规则与CGT — https://apoa-org.github.io/organization-handbook/book-property-depreciation.html
 - 免费试算器 V0.1：Division 43 建筑折旧教学计算 — https://apoa-org.github.io/organization-handbook/property-depreciation-calculator.html
+
+## APOA 12｜澳洲本地服务与小生意
+状态：房产与居住百科 · 8 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-local-services.html
+- 什么工作需要找持牌 Tradie？ · 待补充
+- Quote、call-out fee 与 invoice 怎么看？ · 待补充
+- SOS 这个名字：Tradie 企业怎样取名？ · 待补充
+- 找人上门：预约、验收与售后沟通 · 待补充
+- ABN、商业名称及服务商信息如何核实？ · 待补充
+- 各州技工资格和保险核验 · 待补充
+- 报价争议与消费者投诉 · 待补充
+- 从个人技工到小生意：经营故事 · 待补充
 
 ## APOA 13｜房主安全与风险应对
 状态：房主与小生意安全 · 已上架首篇
@@ -410,7 +421,190 @@
 - 城市更新怎样改变社区？ · 待补充
 - 从卫星城到活动中心 · 待补充
 
-## 筹建方向（不计入33本）
-- 候选 12｜澳洲本地服务与小生意：持牌 Tradie、报价与发票、企业品牌、预约验收与售后、ABN及服务商核实。
-## 外部资料
-书架末尾另有法律法规、志愿服务标准与行业研究原始来源，请见：https://apoa-org.github.io/organization-handbook/bookshelf.html#external-sources
+## APOA 35｜澳洲家庭能源与居住账单
+状态：房产与居住百科 · 11 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-household-energy-bills.html
+- 电费、气费、水费账单怎样读？ · 待补充
+- Daily Supply Charge 与分时电价 · 待补充
+- 比较能源零售商与合同 · 待补充
+- 太阳能、上网电价与电池回本情景 · 待补充
+- 虚拟电厂 VPP · 待补充
+- 全屋电气化与热泵 · 待补充
+- 隔热、玻璃与密封节能 · 待补充
+- 雨水箱、灰水与节水 · 待补充
+- Council Rates 与账单核对 · 待补充
+- 各州补贴的资格与查询 · 待补充
+- 太阳能推销骗局与合同核查 · 待补充
+
+## APOA 36｜澳洲商业地产与商业租约
+状态：房产与居住百科 · 10 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-commercial-property.html
+- 商业租约与住宅租约的区别 · 待补充
+- Retail Lease 与其他商业租约 · 待补充
+- Outgoings 和空调维修 · 待补充
+- 租期、续租选择权及租金调整 · 待补充
+- Make Good 恢复原状条款 · 待补充
+- 商铺、办公室与仓库投资 · 待补充
+- 带租约商铺与买生意的区别 · 待补充
+- 商业贷款、GST 与尽职调查 · 待补充
+- 住宅内经营家庭生意 · 待补充
+- 前店后居的历史与现代用途 · 待补充
+
+## APOA 37｜澳洲短租与多元出租方式
+状态：房产与居住百科 · 10 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-short-stays-shared-housing.html
+- Airbnb 与其他短租模式 · 待补充
+- 短租税、登记和地方规划 · 待补充
+- OC 规章与公寓短租 · 待补充
+- Rooming House 牌照与安全 · 待补充
+- 分租、转租与合租的区别 · 待补充
+- 奶奶房合法出租 · 待补充
+- 学生寄宿 Homestay · 待补充
+- 短租保险与税务 · 待补充
+- 短租与长租收益情景比较 · 待补充
+- 宗教或历史建筑改作住宿的审批研究 · 待补充
+
+## APOA 38｜澳洲庭院与花园手册
+状态：房产与居住百科 · 10 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-garden-backyard.html
+- 土壤、气候与种植季节 · 待补充
+- 后院种出家乡味：丝瓜、冬瓜、韭菜和香椿 · 待补充
+- 柑橘、无花果与果树维护 · 待补充
+- 草坪品种与日常养护 · 待补充
+- 树木保护与修剪许可 · 待补充
+- 挡土墙、Decking 与户外排水 · 待补充
+- 节水灌溉与雨水利用 · 待补充
+- 与负鼠、鸟类和其他野生动物共处 · 待补充
+- 小庭院与阳台种植 · 待补充
+- 群友花园四季照片征集 · 待补充
+
+## APOA 39｜房产数据、地图与估价
+状态：房产与居住百科 · 10 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-data-maps.html
+- 各州政府规划地图工具 · 待补充
+- 成交价与历史影像的可用范围 · 待补充
+- 洪水、山火与污染图层 · 待补充
+- 银行估价、市政估值与中介估价 · 待补充
+- ABS Census 与街区数据 · 待补充
+- 房价指数、中位数及样本差异 · 待补充
+- 拍卖成交率如何统计？ · 待补充
+- 租金、收益率及数据口径 · 待补充
+- 房产数据的隐私、版权和使用条件 · 待补充
+- 用公开资料做一次房产调查 · 待补充
+
+## APOA 40｜居家无障碍与适老改造
+状态：房产与居住百科 · 8 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-accessible-ageing-home.html
+- 浴室防滑、扶手与无门槛淋浴 · 待补充
+- 门宽、通道、坡道与轮椅可达性 · 待补充
+- 防跌倒照明与紧急呼叫 · 待补充
+- 认知症友好型居住环境 · 待补充
+- 职业治疗评估与改造方案 · 待补充
+- 政府居家养老及改造支持（核查现行制度） · 待补充
+- 租住者如何协商无障碍改造 · 待补充
+- 退休村与养老机构费用合同的区别 · 待补充
+
+## APOA 41｜澳洲房屋与自然环境
+状态：房产与居住百科 · 9 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-homes-natural-environment.html
+- 洪水与地表排水 · 待补充
+- 山火风险与住宅设计 · 待补充
+- 海岸侵蚀与海平面风险 · 待补充
+- 反应性黏土与地基 · 待补充
+- 地震与建筑抗震 · 待补充
+- 高温与城市热岛 · 待补充
+- 风暴、冰雹与屋面 · 待补充
+- 土壤污染与历史用途 · 待补充
+- 自然风险地图的局限 · 待补充
+
+## APOA 42｜澳洲土地与城市规划
+状态：房产与居住百科 · 9 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-land-urban-planning.html
+- Zoning 与 Overlay · 待补充
+- 土地分割 Subdivision · 待补充
+- 地役权、契约与规划限制 · 待补充
+- 规划许可与公众意见 · 待补充
+- 活动中心与住宅密度 · 待补充
+- 交通导向开发 · 待补充
+- 历史建筑与 Heritage Overlay · 待补充
+- 开放空间、基础设施与人口增长 · 待补充
+- 规划变更如何参与 · 待补充
+
+## APOA 43｜房主与邻居
+状态：房产与居住百科 · 9 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-homeowners-neighbours.html
+- 共有围栏与费用协商 · 待补充
+- 越界树枝与树根 · 待补充
+- 排水、地势与挡土墙争议 · 待补充
+- 噪音、宠物与停车 · 待补充
+- 摄像头与邻里隐私 · 待补充
+- 施工前如何与邻居沟通 · 待补充
+- 调解及证据记录 · 待补充
+- 邻里互助与社区安全 · 待补充
+- 不同文化背景的邻里相处 · 待补充
+
+## APOA 44｜人生不同阶段的家
+状态：房产与居住百科 · 9 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-homes-life-stages.html
+- 第一次离家与合租 · 待补充
+- 成家与第一套房 · 待补充
+- 有孩子后的居住选择 · 待补充
+- 多代同堂与分开居住 · 待补充
+- 家庭变化后的住房安排 · 待补充
+- 空巢与换小房 · 待补充
+- 退休后的社区与归属 · 待补充
+- 租住与自有住宅的不同人生 · 待补充
+- 搬家与告别旧家的记忆 · 待补充
+
+## APOA 45｜澳洲社会住房与住房保障
+状态：房产与居住百科 · 8 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-social-affordable-housing.html
+- 澳洲公共住房的发展 · 待补充
+- 社区住房机构 · 待补充
+- 可负担住房的定义与口径 · 待补充
+- 租金援助与住房支持 · 待补充
+- 住房申请与分配制度（按州核实） · 待补充
+- 无家可归服务与过渡住房 · 待补充
+- 不同收入家庭的住房选择 · 待补充
+- 社会住房的设计与社区融合 · 待补充
+
+## APOA 46｜房子里的法律故事
+状态：房产与居住百科 · 9 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-housing-legal-stories.html
+- 一堵围栏引发的纠纷 · 待补充
+- 树木与地基损害案例 · 待补充
+- 口头租赁承诺的争议 · 待补充
+- 押金与正常损耗案例 · 待补充
+- 买卖合同违约案例 · 待补充
+- 建筑缺陷与工程纠纷 · 待补充
+- 共有物业特别征费争议 · 待补充
+- 保险理赔与申诉案例 · 待补充
+- 房产继承与家庭争议（公开记录及隐私） · 待补充
+
+## APOA 47｜澳洲信仰、多元文化与建筑
+状态：房产与居住百科 · 16 个待研究选题
+阅读入口：https://apoa-org.github.io/organization-handbook/book-faith-multicultural-architecture.html
+- 澳洲宗教与非宗教人口的历史变化（人口普查） · 待补充
+- 澳洲教堂的建筑风格：哥特式、石砌与木构 · 待补充
+- 从乡村小教堂到城市大教堂 · 待补充
+- 华人教会与移民安家故事 · 待补充
+- 澳洲佛寺、道教庙宇与华人会馆 · 待补充
+- 清真寺、印度教寺庙、锡克教谒师所与犹太会堂 · 待补充
+- 原住民与 Country：土地、文化与神圣场所（尊重公开权限） · 待补充
+- 教堂出售后如何改成住宅？ · 待补充
+- 把旧教堂改成 Airbnb 或旅馆的真实案例 · 待补充
+- 教堂变书店、餐厅、艺术馆与社区空间 · 待补充
+- 历史宗教建筑的产权、遗产保护与用途变更 · 待补充
+- 高屋顶、彩色玻璃与旧建筑改造成本 · 待补充
+- 宗教团体与志愿服务、食物援助及社区互助 · 待补充
+- 不同节庆如何改变街区与公共空间 · 待补充
+- 不同文化的家庭住宅、厨房与礼仪空间 · 待补充
+- 群友眼中的澳洲宗教建筑：授权照片征集 · 待补充
+
+## 待核查的资料档案室方向
+- Trove、NAA、Chinese Museum、州立图书馆：华人史及建筑史
+- Wikimedia Commons、Flickr Commons、州立图书馆：逐图确认授权及署名
+- 各州持牌技工及建筑商查询、ABN Lookup
+- Geoscience Australia、CSIRO、各州风险地图
+- ABS Census、各州遗产登记、地方规划及宗教建筑公开史料
+- 已有外部资料：https://apoa-org.github.io/organization-handbook/bookshelf.html#external-sources
