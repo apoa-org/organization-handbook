@@ -2,7 +2,7 @@
 更新：2026-12-07 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
-规划型电子书共 354 个规划选题（1篇正文已发布，353个待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
+规划型电子书共 354 个规划选题（2篇正文已发布，352个待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
 
 ## APOA 01｜社区里的温暖故事
 状态：6 篇文章 · 人物故事
@@ -602,10 +602,10 @@
 - 群友眼中的澳洲宗教建筑：授权照片征集 · 待补充
 
 ## APOA 48｜澳洲节日与居住文化
-状态：房产与居住百科 · 34 个待研究选题
+状态：房产与居住百科 · 1 篇正文 · 33 个待研究选题
 阅读入口：https://apoa-org.github.io/organization-handbook/book-festivals-homes.html
 ### 第一辑：澳洲的夏日圣诞
-- 澳洲人为什么在夏天过圣诞？ · 待补充
+- 澳洲人为什么在夏天过圣诞？ · 第01章已发布 — https://apoa-org.github.io/organization-handbook/australian-summer-christmas-homes.html
 - 澳洲圣诞灯饰地图：街区与家庭灯光秀 · 待补充
 - 把自己的房子变成圣诞童话（授权照片征集） · 待补充
 - 一场圣诞灯光秀要花多少钱？ · 待补充
