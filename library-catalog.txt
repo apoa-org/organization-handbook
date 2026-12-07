@@ -602,7 +602,7 @@
 - 群友眼中的澳洲宗教建筑：授权照片征集 · 待补充
 
 ## APOA 48｜澳洲节日与居住文化
-状态：房产与居住百科 · 4 篇正文 · 31 个待研究选题
+状态：房产与居住百科 · 6 篇正文 · 29 个待研究选题
 阅读入口：https://apoa-org.github.io/organization-handbook/book-festivals-homes.html
 ### 第一辑：澳洲的夏日圣诞
 - 澳洲人为什么在夏天过圣诞？ · 第01章已发布 — https://apoa-org.github.io/organization-handbook/australian-summer-christmas-homes.html
@@ -615,11 +615,11 @@
 - 圣诞节的教堂与唱诗班 · 待补充
 - Carols by Candlelight 的历史 · 待补充
 - 圣诞节买房，也能像 Boxing Day 一样捡漏吗？ · 第10章已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-property-market.html
-- 房主放假了，出租房可不会放假！ · 第11章上已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-rental-property-guide.html
-- 圣诞换租季，房主怎样过个安心年？ · 第11章下已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-rental-changeover.html
-- 全家出门度假，如何照看房子？ · 待补充
+- 房东放假了，出租房可不会放假！ · 第11章上已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-rental-property-guide.html
+- 圣诞换租季，房东怎样过个安心年？ · 第11章下已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-rental-changeover.html
+- 全家出门度假，如何照看好澳洲的家？ · 第12章已发布 — https://apoa-org.github.io/organization-handbook/christmas-holiday-home-checklist.html
 - 圣诞老人的故乡：传说、旅游与建筑 · 待补充
-- Boxing Day 的购物文化 · 待补充
+- 圣诞节连雪糕都买不到，第二天却是全民购物节！ · 第14章已发布 — https://apoa-org.github.io/organization-handbook/boxing-day-home-shopping.html
 - 圣诞节里的社区互助 · 待补充
 - 澳洲人在七月过圣诞？ · 待补充
 
