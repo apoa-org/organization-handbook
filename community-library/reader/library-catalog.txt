@@ -88,13 +88,15 @@
 - 收到诈骗短信，先别急着点：四张图教你识别 — https://apoa-org.github.io/organization-handbook/scam-sms-four-examples-checklist.html
 
 ## APOA 09｜澳洲住宅出租与管理
-状态：5 篇文章 · 出租管理实务与涨租计算器
+状态：6 篇文章 · 出租管理实务与涨租计算器
 阅读入口：https://apoa-org.github.io/organization-handbook/book-homeownership-management.html
 - 一笔房租，怎样变成房主的现金流？ — https://apoa-org.github.io/organization-handbook/rental-cash-flow-how-rent-reaches-owner.html
 - 房主怎样看懂 Rental Statement？ — https://apoa-org.github.io/organization-handbook/rental-statement-how-to-read.html
 - 涨租金，到底是谁说了算？ — https://apoa-org.github.io/organization-handbook/rental-rent-increase-victoria.html
 - 每周涨租10澳元，到底能多赚多少钱？ — https://apoa-org.github.io/organization-handbook/rental-rent-review-cost-calculator.html
 - 租客退房没打扫干净，房主需要亲自上庭吗？ — https://apoa-org.github.io/organization-handbook/victoria-rental-moveout-manager-insurance.html
+
+- 出租房的门锁装对了吗？维州房主的门锁合规指南 — https://apoa-org.github.io/organization-handbook/victoria-rental-door-locks-guide.html
 
 ## APOA 10｜房屋维护与居住安全
 状态：《澳洲房主生存手册》· 6 篇房屋维护与生活知识
