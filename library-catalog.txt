@@ -1,8 +1,8 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-11 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-12 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
-规划型电子书共 363 个规划选题（9章已完成，共10篇正文；354章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
+规划型电子书共 363 个规划选题（10章已完成，共16篇正文；353章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
 
 ## APOA 01｜社区里的温暖故事
 状态：6 篇文章 · 人物故事
@@ -517,10 +517,16 @@
 - 退休村与养老机构费用合同的区别 · 待补充
 
 ## APOA 41｜澳洲房屋与自然环境
-状态：房产与居住百科 · 9 个待研究选题
+状态：房产与居住百科 · 6 篇正文 · 8 章待研究
 阅读入口：https://apoa-org.github.io/organization-handbook/book-homes-natural-environment.html
 - 洪水与地表排水 · 待补充
-- 山火风险与住宅设计 · 待补充
+- 山火风险与住宅设计 · 已完成（六篇正文）
+  - 澳洲山火季，你了解自己房子的风险吗？ — https://apoa-org.github.io/organization-handbook/bushfire-home-risk-guide.html
+  - 后院就是森林，这样的房子能买吗？ — https://apoa-org.github.io/organization-handbook/bushfire-property-buying.html
+  - 同样的房子，为什么山火区建房更贵？ — https://apoa-org.github.io/organization-handbook/bushfire-bal-building-cost.html
+  - 房子没被烧着，山火保险就不赔了吗？ — https://apoa-org.github.io/organization-handbook/bushfire-home-insurance.html
+  - 澳洲房屋是怎样设计防山火的？ — https://apoa-org.github.io/organization-handbook/bushfire-resilient-home-design.html
+  - 山火过后，房主如何理赔和重建家园？ — https://apoa-org.github.io/organization-handbook/bushfire-claims-rebuilding.html
 - 海岸侵蚀与海平面风险 · 待补充
 - 反应性黏土与地基 · 待补充
 - 地震与建筑抗震 · 待补充
