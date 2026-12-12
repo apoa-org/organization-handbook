@@ -52,7 +52,7 @@
 - 结语与附录｜如何正确阅读数据？ — https://apoa-org.github.io/organization-handbook/victoria-volunteering-2025-06.html
 
 ## APOA 05｜IT / AI 应用知识｜数字生活与 AI 实践
-状态：10 篇文章 · 10 项原始资料入口
+状态：11 篇文章 · 10 项原始资料入口
 阅读入口：https://apoa-org.github.io/organization-handbook/ai-github-library-guide.html
 - 第一篇｜不会编程，也能和 AI 一起建设数字图书馆 — https://apoa-org.github.io/organization-handbook/ai-github-library-guide.html
 - 第二篇｜芝麻开门！数字图书馆开始藏宝了 — https://apoa-org.github.io/organization-handbook/ai-digital-library-treasures.html
@@ -64,6 +64,7 @@
 - 第八篇｜APOA 编辑志愿者｜用 ChatGPT 直接向官网发稿 — https://apoa-org.github.io/organization-handbook/chatgpt-wordpress-publishing-guide.html
 - 第九篇｜我在花园晒太阳，Dot 帮我追回了六百多澳元 — https://apoa-org.github.io/organization-handbook/homeowner-ai-insurance-refund.html
 - 第十篇｜电子账单时代，终于有人帮我翻旧账了 — https://apoa-org.github.io/organization-handbook/ai-property-bill-records.html
+- 第十一篇｜圣诞节前，一位独居老人开始囤货了 — https://apoa-org.github.io/organization-handbook/digital-anxiety-christmas-cyber-incidents.html
 - 原始资料索引｜AI 智能体、工具连接与安全治理（10 项） — https://apoa-org.github.io/organization-handbook/ai-agent-technology-sources.html
 
 ## APOA 06｜澳洲房产法律与纠纷
