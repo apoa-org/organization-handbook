@@ -113,6 +113,7 @@
 ## APOA 11｜澳洲房产税务与折旧
 状态：土地税估值异议 · 折旧专题 · 卖房税务问答与试算器
 阅读入口：https://apoa-org.github.io/organization-handbook/book-property-depreciation.html
+- 新篇｜同样一套百万澳元的房子，为什么各地市政费不一样？ — https://apoa-org.github.io/organization-handbook/australia-council-rates-property-valuations.html
 - 新篇｜维州土地税｜如何核查土地估值并提出异议？ — https://apoa-org.github.io/organization-handbook/victoria-land-tax-valuation-objection.html
 - 新篇｜人在海外，卖掉澳洲的房子，到底要交多少税？ — https://apoa-org.github.io/organization-handbook/foreign-resident-home-sale-tax.html
 - 从房主的10年折旧报告问题开始：认识折旧、40年规则与CGT — https://apoa-org.github.io/organization-handbook/book-property-depreciation.html
