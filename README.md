@@ -4,6 +4,10 @@
 
 ## 最新更新
 
+### 2026-12-15｜年度活动补档
+
+- [12月活动档案更新](community/2026-12-event-update.md)：新增 Box Hill 社区政策交流会及第一期思享会，补录悉尼活动双语回顾；[2026活动总索引](events/2026/) 共六场已完成活动。
+
 ### 2026-11-20｜活动及项目进度整理
 
 - [新增：2026 年 11 月公开活动与项目进度](community/2026-11-project-and-activity-update.md)，区分已完成活动、待补活动复盘及尚未立项的 Ideas；这是一份有日期的快照，不是实时看板。
@@ -61,7 +65,7 @@
 | 银行收款信息 | [ANZ收款账号、BSB及付款说明](finance/payment-details.md) |
 | Invoice 与 GST | [开票格式、编号和资料归档规范](finance/invoicing/) |
 | ASIC／ABN公司登记 | [注册证书、地址及当前税务状态](governance/registrations/) |
-| 2026活动档案 | [元宵活动、613座谈会、中秋活动报告及悉尼见面会](events/2026/) |
+| 2026活动档案 | [2026六场已完成活动与报告](events/2026/) |
 | 2026组织发展索引 | [11 月活动与项目公开进度](community/2026-11-project-and-activity-update.md) · [8–10 月发展里程碑](community/2026-development-milestones.md) |
 | APOA介绍 | [组织介绍、使命和架构](about/) |
 | 💡 想法收集箱 | [脑力风暴与志愿者讨论（非已立项项目）](ideas/) |
