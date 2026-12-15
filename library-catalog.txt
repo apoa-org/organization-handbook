@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-13 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-16 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（17章已完成，共23篇正文；352章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -159,9 +159,10 @@
 - 有投资房，还能领澳洲福利吗？ — https://apoa-org.github.io/organization-handbook/investment-property-centrelink-benefits.html
 
 ## APOA 17｜在澳洲建房与装修
-状态：新书导读 · 官网案例与原始资料
+状态：1 篇研究正文 · 导读与官方资料
 阅读入口：https://apoa-org.github.io/organization-handbook/book-building-renovation.html
 - 导读｜把报价变成可核查的预算 — https://apoa-org.github.io/organization-handbook/book-building-renovation.html
+- 新州有现成建房图纸，我家这块地能用吗？ — https://apoa-org.github.io/organization-handbook/nsw-housing-pattern-book-guide.html
 
 ## APOA 18｜澳洲公寓与共有物业
 状态：2 篇馆藏 · OC 费用与业主权益
