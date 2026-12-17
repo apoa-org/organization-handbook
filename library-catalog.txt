@@ -83,11 +83,12 @@
 - 澳大利亚退休与资产传承｜官方资料索引 — https://apoa-org.github.io/organization-handbook/retirement-estate-official-sources.html
 
 ## APOA 08｜澳洲房主防欺诈手册
-状态：1 篇导读 · 1 篇短信识别指南 · 17 个资料入口
+状态：1 篇导读 · 2 篇防诈正文 · 17 个资料入口
 阅读入口：https://apoa-org.github.io/organization-handbook/book-property-fraud-prevention.html
 - 导读｜买房之前，先上一堂反诈课 — https://apoa-org.github.io/organization-handbook/property-fraud-prevention-introduction.html
 - 首批权威资料索引｜17 项原始资料入口 — https://apoa-org.github.io/organization-handbook/property-fraud-prevention-sources.html
 - 收到诈骗短信，先别急着点：四张图教你识别 — https://apoa-org.github.io/organization-handbook/scam-sms-four-examples-checklist.html
+- 交割前的最后一封邮件，可能让房款不翼而飞 — https://apoa-org.github.io/organization-handbook/property-payment-redirection-scam.html
 
 ## APOA 09｜澳洲住宅出租与管理
 状态：6 篇文章 · 出租管理实务与涨租计算器
