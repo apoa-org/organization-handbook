@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-16 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-19 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（18章已收录正文，共24篇正文；351章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -110,6 +110,8 @@
 - Gutter、Stormwater 和 Drain，到底有什么区别？ — https://apoa-org.github.io/organization-handbook/victoria-gutter-stormwater-drains.html
 - 在澳洲，会 DIY 是一种骄傲——但哪些活真能自己干？ — https://apoa-org.github.io/organization-handbook/victoria-home-diy-what-can-you-do.html
 - 水龙头滴水了，自己能修吗？ — https://apoa-org.github.io/organization-handbook/victoria-leaking-tap-diy-washer.html
+
+- 换个马桶圈，原来也有不少学问 — https://apoa-org.github.io/organization-handbook/replace-toilet-seat-diy.html
 
 ## APOA 11｜澳洲房产税务与折旧
 状态：土地税估值异议 · 折旧专题 · 卖房税务问答与试算器
