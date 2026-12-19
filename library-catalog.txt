@@ -2,7 +2,7 @@
 更新：2026-12-20 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
-规划型电子书共 369 个规划选题（18章已收录正文，共24篇正文；351章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
+规划型电子书共 369 个规划选题（19章已收录正文，共25篇正文；350章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
 
 ## APOA 01｜社区里的温暖故事
 状态：6 篇文章 · 人物故事
@@ -536,7 +536,7 @@
 - 退休村与养老机构费用合同的区别 · 待补充
 
 ## APOA 41｜澳洲房屋与自然环境
-状态：房产与居住百科 · 7 篇正文 · 7 章待研究
+状态：房产与居住百科 · 8 篇正文 · 6 章待研究
 阅读入口：https://apoa-org.github.io/organization-handbook/book-homes-natural-environment.html
 - 洪水与地表排水 · 待补充
 - 山火风险与住宅设计 · 已完成（六篇正文）
@@ -553,7 +553,8 @@
 - 高温与城市热岛 · 待补充
 - 风暴、冰雹与屋面 · 待补充
 - 土壤污染与历史用途 · 待补充
-- 自然风险地图的局限 · 待补充
+- 自然风险地图的局限 · 已收录一篇（持续完善）
+  - 圣诞外出度假，山火要看哪张图？ — https://apoa-org.github.io/organization-handbook/christmas-bushfire-travel-guide.html
 
 ## APOA 42｜澳洲土地与城市规划
 状态：房产与居住百科 · 9 个待研究选题
