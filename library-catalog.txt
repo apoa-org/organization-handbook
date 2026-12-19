@@ -641,26 +641,29 @@
 - 群友眼中的澳洲宗教建筑：授权照片征集 · 待补充
 
 ## APOA 48｜澳洲节日与居住文化
-状态：房产与居住百科 · 8 篇正文 · 27 个待研究选题
+状态：房产与居住百科 · 16 篇正文 · 1 篇跨馆关联 · 18 个待研究选题（圣诞辑16/16）
 阅读入口：https://apoa-org.github.io/organization-handbook/book-festivals-homes.html
 ### 第一辑：澳洲的夏日圣诞
 - 澳洲人为什么在夏天过圣诞？ · 第01章已发布 — https://apoa-org.github.io/organization-handbook/australian-summer-christmas-homes.html
 - 万家灯火迎圣诞：澳洲圣诞灯饰与社区活动指南 · 第02章已发布 — https://apoa-org.github.io/organization-handbook/christmas-lights-community-guide.html
-- 把自己的房子变成圣诞童话（授权照片征集） · 待补充
-- 一场圣诞灯光秀要花多少钱？ · 待补充
+- 把自己的房子变成圣诞童话 · 第03章已发布 — https://apoa-org.github.io/organization-handbook/christmas-home-decoration.html
+- 一场圣诞灯光秀要花多少钱 · 第04章已发布 — https://apoa-org.github.io/organization-handbook/christmas-light-display-cost.html
 - 一棵圣诞树，几盆圣诞花：澳洲家庭的节日布置 · 第05章已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-trees-flowers.html
-- 澳洲人的圣诞餐桌 · 待补充
-- 海滩上的圣诞节 · 待补充
-- 圣诞节的教堂与唱诗班 · 待补充
-- Carols by Candlelight 的历史 · 待补充
+- 澳洲人的圣诞餐桌 · 第06章已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-table-bbq.html
+- 海滩上的圣诞节 · 第07章已发布 — https://apoa-org.github.io/organization-handbook/christmas-at-the-beach.html
+- 圣诞节的教堂与唱诗班 · 第08章已发布 — https://apoa-org.github.io/organization-handbook/christmas-church-choirs.html
+- Carols by Candlelight 的历史 · 第09章已发布 — https://apoa-org.github.io/organization-handbook/christmas-carols-by-candlelight-history.html
 - 圣诞节买房，也能像 Boxing Day 一样捡漏吗？ · 第10章已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-property-market.html
 - 房东放假了，出租房可不会放假！ · 第11章上已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-rental-property-guide.html
 - 圣诞换租季，房东怎样过个安心年？ · 第11章下已发布 — https://apoa-org.github.io/organization-handbook/australian-christmas-rental-changeover.html
 - 全家出门度假，如何照看好澳洲的家？ · 第12章已发布 — https://apoa-org.github.io/organization-handbook/christmas-holiday-home-checklist.html
-- 圣诞老人的故乡：传说、旅游与建筑 · 待补充
+- 圣诞老人的故乡：传说、旅游与建筑 · 第13章已发布 — https://apoa-org.github.io/organization-handbook/santa-claus-home-finland.html
 - 圣诞节连雪糕都买不到，第二天却是全民购物节！ · 第14章已发布 — https://apoa-org.github.io/organization-handbook/boxing-day-home-shopping.html
 - 圣诞节里的社区互助 · 第15章跨馆关联 — https://apoa-org.github.io/organization-handbook/digital-anxiety-christmas-cyber-incidents.html
-- 澳洲人在七月过圣诞？ · 待补充
+- 澳洲人在七月过圣诞 · 第16章已发布 — https://apoa-org.github.io/organization-handbook/christmas-in-july-australia.html
+
+- 补充阅读：圣诞外出度假山火地图（APOA 41） — https://apoa-org.github.io/organization-handbook/christmas-bushfire-travel-guide.html
+- 补充阅读：澳洲八城圣诞与跨年活动年度档案 — https://apoa-org.github.io/organization-handbook/australia-christmas-new-year-events-2026.html
 
 ### 第二辑：澳洲一年的节日与纪念日
 - 跨年夜与城市烟花 · 待补充
@@ -692,4 +695,3 @@
 - ABS Census、各州遗产登记、地方规划及宗教建筑公开史料
 - 已有外部资料：https://apoa-org.github.io/organization-handbook/bookshelf.html#external-sources
 
-- APOA 48 圣诞专题补充资料｜澳洲八城圣诞与跨年活动年度档案 — https://apoa-org.github.io/organization-handbook/australia-christmas-new-year-events-2026.html
