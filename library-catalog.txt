@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-19 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-20 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（18章已收录正文，共24篇正文；351章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -156,6 +156,7 @@
 - 热门公立学校学区的房价溢价与长期增长｜Cotality 2025 研究资料 — https://apoa-org.github.io/organization-handbook/cotality-school-catchment-housing-premiums-2025.html
 - 买带租约的房子｜全国原始资料索引（维州、昆州重点） — https://apoa-org.github.io/organization-handbook/victoria-tenanted-property-purchase-sources.html
 - 买房之前，把地图放大一点｜周边设施与风险调查资料索引 — https://apoa-org.github.io/organization-handbook/victoria-property-neighbourhood-due-diligence-sources.html
+- 第14章｜与朋友合买房产：产权、贷款、费用分摊与退出机制 · 研究中（已收录案例及产权原始资料）
 
 ## APOA 16｜澳洲房贷与房产投资
 状态：新书导读 · 官方工具与关联阅读
@@ -487,7 +488,7 @@
 - 短租税、登记和地方规划 · 待补充
 - OC 规章与公寓短租 · 待补充
 - Rooming House 牌照与安全 · 待补充
-- 分租、转租与合租的区别 · 待补充
+- 第05章｜自住房空房出租、寄宿、分租与合租的区别 · 研究中（已收录维州寄宿、房间出租与联邦税务资料）
 - 奶奶房合法出租 · 待补充
 - 学生寄宿 Homestay · 待补充
 - 短租保险与税务 · 待补充
