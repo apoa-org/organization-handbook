@@ -659,7 +659,7 @@
 - 全家出门度假，如何照看好澳洲的家？ · 第12章已发布 — https://apoa-org.github.io/organization-handbook/christmas-holiday-home-checklist.html
 - 圣诞老人的故乡：传说、旅游与建筑 · 待补充
 - 圣诞节连雪糕都买不到，第二天却是全民购物节！ · 第14章已发布 — https://apoa-org.github.io/organization-handbook/boxing-day-home-shopping.html
-- 圣诞节里的社区互助 · 待补充
+- 圣诞节里的社区互助 · 第15章跨馆关联 — https://apoa-org.github.io/organization-handbook/digital-anxiety-christmas-cyber-incidents.html
 - 澳洲人在七月过圣诞？ · 待补充
 
 ### 第二辑：澳洲一年的节日与纪念日
@@ -691,3 +691,5 @@
 - Geoscience Australia、CSIRO、各州风险地图
 - ABS Census、各州遗产登记、地方规划及宗教建筑公开史料
 - 已有外部资料：https://apoa-org.github.io/organization-handbook/bookshelf.html#external-sources
+
+- APOA 48 圣诞专题补充资料｜澳洲八城圣诞与跨年活动年度档案 — https://apoa-org.github.io/organization-handbook/australia-christmas-new-year-events-2026.html
