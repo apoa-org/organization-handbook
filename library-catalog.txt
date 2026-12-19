@@ -78,9 +78,21 @@
 - 去 NCAT / VCAT 之前，房主先弄清楚这六件事 — https://apoa-org.github.io/organization-handbook/ncat-vcat-property-dispute-hearing-preparation.html
 
 ## APOA 07｜澳大利亚退休与资产传承
-状态：1 篇资料索引 · 55 个机构原站入口
+状态：1 篇正文 · 1 篇资料索引 · 55 个机构原站入口；退休住房专题10章规划（1章完成，9章待研究）
 阅读入口：https://apoa-org.github.io/organization-handbook/book-retirement-estate.html
 - 澳大利亚退休与资产传承｜官方资料索引 — https://apoa-org.github.io/organization-handbook/retirement-estate-official-sources.html
+
+### 退休与养老住房专题
+- 第01章｜母亲去世七年 养老公寓仍在收费 — https://apoa-org.github.io/organization-handbook/retirement-village-exit-fees.html
+- 第02章｜澳洲退休后的六种住房选择 · 待研究
+- 第03章｜退休村究竟是买房还是买居住权 · 待研究
+- 第04章｜Over 55s 社区与土地租赁模式 · 待研究
+- 第05章｜退休村的收费模式和真实居住成本 · 待研究
+- 第06章｜澳洲各州退休村法律与改革 · 待研究
+- 第07章｜从退休村搬进养老院 · 待研究
+- 第08章｜卖掉自住房对养老金的影响 · 待研究
+- 第09章｜退休住房与遗产继承 · 待研究
+- 第10章｜退休住房选购及合同检查手册 · 待研究
 
 ## APOA 08｜澳洲房主防欺诈手册
 状态：1 篇导读 · 2 篇防诈正文 · 17 个资料入口
