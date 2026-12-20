@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-20 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-21 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（19章已收录正文，共25篇正文；350章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -202,10 +202,11 @@
 - 外部案例与新闻解读 · 3 则 — https://apoa-org.github.io/organization-handbook/book-homeowner-stories.html#external
 
 ## APOA 20｜澳洲卖房手册
-状态：1 篇正文 · 12 章与附录规划 · 8 项官方资料
+状态：2 篇正文 · 12 章与附录规划 · 8 项官方资料
 阅读入口：https://apoa-org.github.io/organization-handbook/book-property-selling.html
 - 导读、全书目录及首批官方资料 — https://apoa-org.github.io/organization-handbook/book-property-selling.html
 - 第06章｜带着租客卖，还是等空房再卖？ — https://apoa-org.github.io/organization-handbook/selling-tenanted-property.html
+- 第07章｜遇到恶意竞拍者，房主只能自认倒霉吗？ — https://apoa-org.github.io/organization-handbook/auction-bidder-refuses-to-sign-victoria.html
 
 ## APOA 21｜名人与房产
 状态：趣味房产与居住文化 · 1 篇正文 · 15 章待研究
