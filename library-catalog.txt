@@ -465,14 +465,14 @@
 - 从卫星城到活动中心 · 待补充
 
 ## APOA 35｜澳洲家庭能源与居住账单
-状态：房产与居住百科 · 12 个待研究选题
+状态：房产与居住百科 · 1 篇已发布 · 11 个目录待研究选题
 阅读入口：https://apoa-org.github.io/organization-handbook/book-household-energy-bills.html
 - 电费、气费、水费账单怎样读？ · 待补充
 - Daily Supply Charge 与分时电价 · 待补充
 - 比较能源零售商与合同 · 待补充
 - 太阳能、上网电价与电池回本情景 · 待补充
 - 虚拟电厂 VPP · 待补充
-- 全屋电气化与热泵 · 待补充
+- 全屋电气化与热泵｜安装热泵的公司倒闭了，保修怎么办？ · 已发布：https://apoa-org.github.io/organization-handbook/heat-pump-installer-warranty.html
 - 隔热、玻璃与密封节能 · 待补充
 - 雨水箱、灰水与节水 · 待补充
 - Council Rates 与账单核对 · 待补充
