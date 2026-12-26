@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-24 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-27 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（20章已收录正文，共26篇正文；349章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -551,9 +551,9 @@
 - 退休村与养老机构费用合同的区别 · 待补充
 
 ## APOA 41｜澳洲房屋与自然环境
-状态：房产与居住百科 · 8 篇正文 · 6 章待研究
+状态：房产与居住百科 · 8 篇正文 + 1 篇研究资料卡 · 5 章待研究，另1章已收资料待完善
 阅读入口：https://apoa-org.github.io/organization-handbook/book-homes-natural-environment.html
-- 洪水与地表排水 · 待补充
+- 洪水与地表排水 · 第01章资料卡《离河很远，为什么暴雨也会淹进家？》，持续完善（不计入完整正文） — https://apoa-org.github.io/organization-handbook/urban-overland-flooding-source-card.html
 - 山火风险与住宅设计 · 已完成（六篇正文）
   - 澳洲山火季，你了解自己房子的风险吗？ — https://apoa-org.github.io/organization-handbook/bushfire-home-risk-guide.html
   - 后院就是森林，这样的房子能买吗？ — https://apoa-org.github.io/organization-handbook/bushfire-property-buying.html
