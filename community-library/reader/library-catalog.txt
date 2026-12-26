@@ -230,12 +230,12 @@
 
 
 ## APOA 22｜世界房产奇闻
-状态：趣味房产与居住文化 · 2 篇正文 · 15 个待研究选题
+状态：趣味房产与居住文化 · 4 篇正文 · 14 个待研究选题
 阅读入口：https://apoa-org.github.io/organization-handbook/book-property-oddities.html
 - 世界上有哪些极窄住宅？ · 待补充
 - 一澳元或一欧元房屋：交易背后的条件 · 待补充
 - 地下住宅如何采光与通风？ · 待补充
-- 旧教堂、车站和水塔怎样变成住宅？ · 待补充
+- 山火烧掉了家，他们在一节老火车里住了三年 · 第04章已收录案例，其他建筑再利用案例待补 — https://apoa-org.github.io/organization-handbook/sarsfield-railway-carriage-home.html
 - 漂浮住宅与水上建筑 · 待补充
 - 买下一座城堡的维护成本 · 待补充
 - 私人岛屿的居住与交易故事 · 待补充
@@ -249,6 +249,7 @@
 - 整座村庄挂牌出售的故事 · 待补充
 - 3万澳元就能买一座警察局？在澳洲，搬家真的可以把房子一起搬走！ · 第16章已发布 — https://apoa-org.github.io/organization-handbook/clermont-police-station-relocatable-building.html
 - 为了给自己家做一扇窗，他竟然找到了 NASA！ · 第17章已发布 — https://apoa-org.github.io/organization-handbook/bubble-house-karalee.html
+- 5.5万澳元的海边小屋，为什么一年只能住半年？ · 第18章已发布 — https://apoa-org.github.io/organization-handbook/batehaven-holiday-cabin-180-days.html
 
 ## APOA 23｜澳洲住房简史
 状态：趣味房产与居住文化 · 21 个待研究选题
