@@ -4,6 +4,11 @@
 
 ## 最新更新
 
+### 2026-12-27｜图书馆与全渠道数字内容矩阵
+
+- [整体内容运营与编辑规范](https://github.com/Kitty52u/APOA-web/blob/main/docs/content-guidelines/APOA-Editorial-Guidelines-v1.0.md) 与 [社区图书馆 AI 工作说明](community-library/AGENTS.md) 明确：图书馆是所有数字渠道的长期素材库，AI Agents 主动挖掘素材、跨主题组合、独立策划内容；图书馆上架原则上不自动发布官网或其他渠道。
+- [运营规范入口](operations/README.md) 汇集现行工作说明。
+
 ### 2026-12-15｜年度活动补档
 
 - [12月活动档案更新](community/2026-12-event-update.md)：新增 Box Hill 社区政策交流会及第一期思享会，补录悉尼活动双语回顾；[2026活动总索引](events/2026/) 共六场已完成活动。
