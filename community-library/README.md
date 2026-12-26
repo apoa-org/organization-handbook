@@ -2,7 +2,11 @@
 
 **Read · Listen · Share · Grow｜阅读 · 聆听 · 分享 · 共同成长**
 
-APOA 社区图书馆是一个逐步积累、面向公众开放的学习资料项目。
+APOA 社区图书馆是一个逐步积累、面向公众开放的学习资料项目，也是 APOA 全渠道数字内容矩阵的共同知识资产与素材来源。
+
+## 数字内容矩阵定位（2026-12-27）
+
+**一次采集，长期积累，多次创作，多渠道传播。** 图书馆以事实核实、资料收集、案例归档和长期知识积累为主；所有 AI Agents 主动检索馆藏，独立策划官网、电子通讯、微信及视频号、抖音、小红书、YouTube、Facebook、Instagram、LinkedIn、播客/音频及其他渠道的数字内容。馆藏不等于官网待发稿，原则上不逐篇发布到 APOA 官网、不自动推送其他渠道；按适合的受众、形式及既有渠道授权精选制作、独立发布。详见 [AI 工作说明](AGENTS.md)、[AI 快速目录](https://apoa-org.github.io/organization-handbook/library-catalog.txt) 与 [整体内容运营规范](https://github.com/Kitty52u/APOA-web/blob/main/docs/content-guidelines/APOA-Editorial-Guidelines-v1.0.md)。
 
 ## 内容原则：权威来源与中文学习解读
 
@@ -56,6 +60,8 @@ APOA 社区图书馆是一个逐步积累、面向公众开放的学习资料项
 ## English
 
 **APOA Community Library — Sources & Chinese Translations (Pilot)**
+
+The library is APOA’s shared, continually growing source collection for its entire digital content matrix. Agents proactively reuse verified material to plan channel-native articles, videos, social posts, audio and other formats; library additions are not automatically published to the APOA website or social media.
 
 Our initial priority is to index primary sources from Australian regulators and professional bodies, with brief English excerpts and faithful Chinese translations. Every item should name its publisher, edition/date, original URL, and access date.
 
