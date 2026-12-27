@@ -137,10 +137,11 @@
 - 免费试算器 V0.1：Division 43 建筑折旧教学计算 — https://apoa-org.github.io/organization-handbook/property-depreciation-calculator.html
 
 ## APOA 12｜澳洲本地服务与小生意
-状态：房产与居住百科 · 8 个待研究选题
+状态：房产与居住百科 · 1 张研究资料卡 · 8 章待完整研究
 阅读入口：https://apoa-org.github.io/organization-handbook/book-local-services.html
 - 什么工作需要找持牌 Tradie？ · 待补充
-- Quote、call-out fee 与 invoice 怎么看？ · 待补充
+- Quote、call-out fee 与 invoice 怎么看？ · 第02章已有资料卡，待完整研究 — https://apoa-org.github.io/organization-handbook/book-local-services.html#tradie-callout-quote-card
+  - 师傅上门了，为什么没修好也要收费？
 - SOS 这个名字：Tradie 企业怎样取名？ · 待补充
 - 找人上门：预约、验收与售后沟通 · 待补充
 - ABN、商业名称及服务商信息如何核实？ · 待补充
