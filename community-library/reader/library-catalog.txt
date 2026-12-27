@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-27 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-28 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（20章已收录正文，共26篇正文；349章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -316,21 +316,24 @@
 - 卖房后的回顾与反思 · 待补充
 
 ## APOA 26｜有趣的居家生活
-状态：趣味房产与居住文化 · 6 篇正文 · 15 章待研究
+状态：趣味房产与居住文化 · 6 篇正文 + 3 张研究资料卡 · 15 章待完整研究
 阅读入口：https://apoa-org.github.io/organization-handbook/book-home-life.html
 - 澳洲人的后院与花园 · 待补充
 - 周末 DIY 与家庭装修文化 · 待补充
 - 老房子的改造前后 · 待补充
-- 车库里的生活 · 待补充
+- 车库里的生活 · 第04章已有资料卡，待完整研究 — https://apoa-org.github.io/organization-handbook/book-home-life.html#garage-battery-safety-card
+  - 圣诞收到电动滑板车，在哪儿充电？
 - 邻里之间的温暖故事 · 待补充
 - 群友花园与家居照片征集 · 待补充
 - 从厨房到后院：澳洲人的 BBQ 与户外厨房 · 第07章已发布 — https://apoa-org.github.io/organization-handbook/australian-alfresco-bbq-kitchen.html
 - 草坪情结从何而来？ · 待补充
 - 后院养鸡体验 · 待补充
 - 柠檬树与无花果树 · 待补充
-- 周末逛 Bunnings · 待补充
+- 周末逛 Bunnings · 第11章已有资料卡，待完整研究 — https://apoa-org.github.io/organization-handbook/book-home-life.html#bunnings-face-recognition-card
+  - 逛五金店，为什么店门口会有面部识别提醒？
 - 搬家与 Garage Sale · 待补充
-- 路边旧家具去了哪里？ · 待补充
+- 路边旧家具去了哪里？ · 第13章已有资料卡，待完整研究 — https://apoa-org.github.io/organization-handbook/book-home-life.html#mirboo-upcycling-card
+  - 路边捡来的旧椅子，成了花园长桌宴的主角
 - 圣诞住宅灯光秀 · 待补充
 - 人老了房子也老了：居家养老 · 待补充
 - 为猫狗改造住宅 · 待补充
