@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-28 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-29 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（20章已收录正文，共26篇正文；349章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -103,7 +103,7 @@
 - 交割前的最后一封邮件，可能让房款不翼而飞 — https://apoa-org.github.io/organization-handbook/property-payment-redirection-scam.html
 
 ## APOA 09｜澳洲住宅出租与管理
-状态：6 篇文章 · 出租管理实务与涨租计算器
+状态：6 篇文章 + 1 张资料卡 · 出租管理实务与涨租计算器
 阅读入口：https://apoa-org.github.io/organization-handbook/book-homeownership-management.html
 - 一笔房租，怎样变成房主的现金流？ — https://apoa-org.github.io/organization-handbook/rental-cash-flow-how-rent-reaches-owner.html
 - 房主怎样看懂 Rental Statement？ — https://apoa-org.github.io/organization-handbook/rental-statement-how-to-read.html
@@ -112,6 +112,7 @@
 - 租客退房没打扫干净，房主需要亲自上庭吗？ — https://apoa-org.github.io/organization-handbook/victoria-rental-moveout-manager-insurance.html
 
 - 出租房的门锁装对了吗？维州房主的门锁合规指南 — https://apoa-org.github.io/organization-handbook/victoria-rental-door-locks-guide.html
+- 租客不在了，租约上没名字的人还住在里面怎么办？ · 第四、五部资料卡 — https://apoa-org.github.io/organization-handbook/book-homeownership-management.html#unapproved-occupants-qld-card
 
 ## APOA 10｜房屋维护与居住安全
 状态：《澳洲房主生存手册》· 6 篇房屋维护与生活知识
@@ -278,18 +279,18 @@
 - Fibro：纤维水泥板住宅的历史与石棉风险 · 待补充
 
 ## APOA 24｜我们住的地方
-状态：趣味房产与居住文化 · 16 个待研究选题
+状态：趣味房产与居住文化 · 1 篇正文 + 1 张资料卡 · 15 章待完整研究
 阅读入口：https://apoa-org.github.io/organization-handbook/book-neighbourhood-stories.html
 - Box Hill 的华人移民与街区变迁 · 待补充
 - Glen Waverley 的地名与发展历史 · 待补充
 - McKinnon 的学校与街区故事 · 待补充
-- Brighton 的彩色海滩小屋 · 待补充
+- Brighton 的彩色海滩小屋 · 已发布 — https://apoa-org.github.io/organization-handbook/brighton-bathing-boxes.html
 - 澳洲街道与地名怎样命名？ · 待补充
 - 社区老照片：同一条街的过去与今天 · 待补充
 - Doncaster 的果园去了哪里？ · 待补充
 - Balwyn 的街区发展 · 待补充
 - Springvale 的多元移民 · 待补充
-- Richmond 工业区与住宅变迁 · 待补充
+- 第10章｜Richmond 工业区与住宅变迁 · 研究中（曾经生产红头火柴的工厂，怎样变成墨尔本的新酒店街区？） — https://apoa-org.github.io/organization-handbook/book-neighbourhood-stories.html#cremorne-matchworks-heritage-card
 - Carlton 的意大利移民与咖啡文化 · 待补充
 - 墨尔本 Chinatown 的历史变迁 · 待补充
 - Toorak 豪宅区如何形成？ · 待补充
@@ -470,9 +471,9 @@
 - 从卫星城到活动中心 · 待补充
 
 ## APOA 35｜澳洲家庭能源与居住账单
-状态：房产与居住百科 · 1 篇已发布 · 11 个目录待研究选题
+状态：房产与居住百科 · 1 篇正文 + 1 张资料卡 · 13 章待完整研究
 阅读入口：https://apoa-org.github.io/organization-handbook/book-household-energy-bills.html
-- 电费、气费、水费账单怎样读？ · 待补充
+- 第01章｜电费、气费、水费账单怎样读？ · 研究中（电费也要先充值？偏远地区的家庭怎样度过酷暑） — https://apoa-org.github.io/organization-handbook/book-household-energy-bills.html#nt-prepaid-power-card
 - Daily Supply Charge 与分时电价 · 待补充
 - 比较能源零售商与合同 · 待补充
 - 太阳能、上网电价与电池回本情景 · 待补充
@@ -484,6 +485,8 @@
 - 各州补贴的资格与查询 · 待补充
 - 太阳能推销骗局与合同核查 · 待补充
 - 澳洲住宅的星级是怎么算出来的？从一星到十星的房子 · 待补充
+- 家用电池补贴怎么变？安装日期、容量与报价的关系 · 待研究
+- 澳洲住宅装太阳能到底值不值？发电、储能、成本与长期风险 · 待研究
 
 ## APOA 36｜澳洲商业地产与商业租约
 状态：房产与居住百科 · 10 个待研究选题
