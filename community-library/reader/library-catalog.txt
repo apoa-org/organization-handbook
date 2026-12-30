@@ -115,7 +115,7 @@
 - 租客不在了，租约上没名字的人还住在里面怎么办？ · 第四、五部资料卡 — https://apoa-org.github.io/organization-handbook/book-homeownership-management.html#unapproved-occupants-qld-card
 
 ## APOA 10｜房屋维护与居住安全
-状态：《澳洲房主生存手册》· 6 篇房屋维护与生活知识
+状态：《澳洲房主生存手册》· 8 篇房屋维护与生活知识 + 1 张研究资料卡
 阅读入口：https://apoa-org.github.io/organization-handbook/book-home-maintenance.html
 - 女儿生日，厨房里来了一位不速之客 — https://apoa-org.github.io/organization-handbook/possum-birthday-kitchen-wildlife-victoria.html
 - 蜜蜂住进窗框缝隙，怎么办？ — https://apoa-org.github.io/organization-handbook/bees-in-window-frame.html
@@ -127,6 +127,7 @@
 - 换个马桶圈，原来也有不少学问 — https://apoa-org.github.io/organization-handbook/replace-toilet-seat-diy.html
 
 - 花几百澳元，给家里的马桶升个级 — https://apoa-org.github.io/organization-handbook/smart-bidet-toilet-seat-diy.html
+- 2027年元旦起，昆州自住房也要装互联烟感器 · 研究资料卡（2026-12-31；待完整研究） — https://apoa-org.github.io/organization-handbook/book-home-maintenance.html#qld-smoke-alarm-2027-card
 
 ## APOA 11｜澳洲房产税务与折旧
 状态：土地税估值异议 · 折旧专题 · 卖房税务问答与试算器
