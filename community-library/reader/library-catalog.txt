@@ -151,9 +151,10 @@
 - 从个人技工到小生意：经营故事 · 待补充
 
 ## APOA 13｜房主安全与风险应对
-状态：房主与小生意安全 · 已上架首篇
+状态：房主与小生意安全 · 已上架首篇 + 1 张研究资料卡
 阅读入口：https://apoa-org.github.io/organization-handbook/book-property-security-crime-response.html
 - 监控拍下了蒙面人，店主却是第二天才知道 — https://apoa-org.github.io/organization-handbook/cafe-break-in-cctv-alerts-insurance.html
+- 治安法案通过、生效与房主安全：三个时间点 · 研究资料卡（2026-12-31，生效报道待官方记录核实） — https://apoa-org.github.io/organization-handbook/book-property-security-crime-response.html#crime-law-commencement-2026
 
 ## APOA 14｜澳洲房主保险与风险管理
 状态：1 篇文章 + 全国保险法规及 PDS 资料索引
