@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-30 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2026-12-31 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（20章已收录正文，共26篇正文；349章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -579,17 +579,18 @@
   - 圣诞外出度假，山火要看哪张图？ — https://apoa-org.github.io/organization-handbook/christmas-bushfire-travel-guide.html
 
 ## APOA 42｜澳洲土地与城市规划
-状态：房产与居住百科 · 9 个待研究选题
+状态：房产与居住百科 · 10 个规划选题，3章已有研究资料卡，均待完整研究
 阅读入口：https://apoa-org.github.io/organization-handbook/book-land-urban-planning.html
 - Zoning 与 Overlay · 待补充
-- 土地分割 Subdivision · 待补充
+- 土地分割 Subdivision · 研究中（Wantirna South 旧采石场分期开发） — https://apoa-org.github.io/organization-handbook/book-land-urban-planning.html#wantirna-quarry-subdivision
 - 地役权、契约与规划限制 · 待补充
 - 规划许可与公众意见 · 待补充
 - 活动中心与住宅密度 · 待补充
 - 交通导向开发 · 待补充
 - 历史建筑与 Heritage Overlay · 待补充
-- 开放空间、基础设施与人口增长 · 待补充
+- 开放空间、基础设施与人口增长 · 研究中（活动中心基础设施贡献费） — https://apoa-org.github.io/organization-handbook/book-land-urban-planning.html#activity-centre-icp-2027
 - 规划变更如何参与 · 研究中（VC326法定通知及SRL公众意见资料卡，12月29日补充） — https://apoa-org.github.io/organization-handbook/book-land-urban-planning.html#vc326-gas-planning-notice
+- 第10章｜一块独立屋土地能建几套？小型住宅开发的规划条件 · 已有研究线索，待核实
 
 ## APOA 43｜房主与邻居
 状态：房产与居住百科 · 1 张资料卡 · 8 章待研究，1章待完整研究
@@ -688,7 +689,7 @@
 - 补充阅读：澳洲八城圣诞与跨年活动年度档案 — https://apoa-org.github.io/organization-handbook/australia-christmas-new-year-events-2026.html
 
 ### 第二辑：澳洲一年的节日与纪念日
-- 第17章｜跨年夜与城市烟花｜跨年夜去看烟花，独自在家的猫狗怎么办？ · 已收录资料卡（待完整研究） — https://apoa-org.github.io/organization-handbook/book-festivals-homes.html#new-year-fireworks-pets-card
+- 第17章｜跨年夜与城市烟花｜跨年夜去看烟花，独自在家的猫狗怎么办？ · 已收录资料卡（12月31日补充新州芯片登记维护；待完整研究） — https://apoa-org.github.io/organization-handbook/book-festivals-homes.html#new-year-fireworks-pets-card
 - Australia Day：历史与不同群体的理解 · 待补充
 - 复活节：家庭活动与长周末 · 待补充
 - ANZAC Day：历史记忆与纪念建筑 · 待补充
