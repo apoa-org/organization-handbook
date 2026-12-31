@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2026-12-31 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2027-01-01 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（20章已收录正文，共26篇正文；349章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -621,13 +621,13 @@
 - 搬家与告别旧家的记忆 · 待补充
 
 ## APOA 45｜澳洲社会住房与住房保障
-状态：房产与居住百科 · 8 个待研究选题
+状态：房产与居住百科 · 8 个待完整研究选题 · 第05章已收录资料卡
 阅读入口：https://apoa-org.github.io/organization-handbook/book-social-affordable-housing.html
 - 澳洲公共住房的发展 · 待补充
 - 社区住房机构 · 待补充
 - 可负担住房的定义与口径 · 待补充
 - 租金援助与住房支持 · 待补充
-- 住房申请与分配制度（按州核实） · 待补充
+- 第05章｜住房申请与分配制度（按州核实） · ACT住房权2027元旦生效资料卡，待完整研究 — https://apoa-org.github.io/organization-handbook/book-social-affordable-housing.html#act-right-to-housing-2027
 - 无家可归服务与过渡住房 · 待补充
 - 不同收入家庭的住房选择 · 待补充
 - 社会住房的设计与社区融合 · 待补充
