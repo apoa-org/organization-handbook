@@ -1,8 +1,8 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2027-01-02 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2027-01-02 · 50本馆藏 · 规划型电子书及持续更新专题（12、21–50）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
-规划型电子书共 369 个规划选题（20章已收录正文，共26篇正文；349章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
+各馆藏正文、资料卡、跨馆关联及待研究选题状态以各书目录与完整书架为准。早期馆藏列出书架阅读条目，未核实的选题不是事实结论。
 
 ## APOA 01｜社区里的温暖故事
 状态：6 篇文章 · 人物故事
@@ -713,6 +713,24 @@
 - 越南新年 · 待补充
 - 澳洲原住民文化活动：历史、土地与社区（尊重公开权限） · 待补充
 - 一个家庭，两种文化：跨文化家庭怎样过节 · 待补充
+
+## APOA 49｜澳洲区域与建筑文化
+状态：45 个待研究选题 · 导读已上架
+阅读入口：https://apoa-org.github.io/organization-handbook/book-australian-regions-architecture.html
+- 土地与建筑文化、八州领地建筑地图、住宅图鉴、街区生活、城市地标、交通变化、公共空间、社区影像 · 详细目录见书内
+
+## APOA 50｜房产罪案档案
+状态：7 张已收录案例资料卡 · 后续研究持续完善
+阅读入口：https://apoa-org.github.io/organization-handbook/book-property-crime-files.html
+- 墨尔本 Murrumbeena：旧宅翻修后创下当时单套住宅成交纪录 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc001
+- 悉尼 Greenwich：从旧屋到空地，再到588万澳元新宅 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc002
+- 昆州 Collingwood Park：受火灾损坏的住宅50万成交 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc003
+- 墨尔本 South Yarra：设计师遗产中的商铺与住宅 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc004
+- 悉尼 North Ryde：未披露历史导致交易撤回 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc005
+- 南澳 Snowtown：前银行与附属住宅重新投入使用 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc006
+- 珀斯 Willagee：历史披露后42.5万成交 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc007
+- 维州、新州重大事实披露资料 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#disclosure
+- 后续：产权诈骗、出租房犯罪、房产纠纷、保险犯罪、犯罪资产处置 · 待研究
 
 ## 待核查的资料档案室方向
 - Trove、NAA、Chinese Museum、州立图书馆：华人史及建筑史
