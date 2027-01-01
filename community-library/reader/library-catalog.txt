@@ -1,5 +1,5 @@
 # APOA 社区图书馆｜AI 馆藏目录
-更新：2027-01-01 · 48本馆藏 · 29本规划型电子书（12、21–48）
+更新：2027-01-02 · 48本馆藏 · 29本规划型电子书（12、21–48）
 首页：https://apoa-org.github.io/organization-handbook/
 书架：https://apoa-org.github.io/organization-handbook/bookshelf.html
 规划型电子书共 369 个规划选题（20章已收录正文，共26篇正文；349章待研究）；早期馆藏列出书架阅读条目，完整规划请读书内目录。未核实的选题不是事实结论。
@@ -130,8 +130,9 @@
 - 2027年元旦起，昆州自住房也要装互联烟感器 · 研究资料卡（2026-12-31；待完整研究） — https://apoa-org.github.io/organization-handbook/book-home-maintenance.html#qld-smoke-alarm-2027-card
 
 ## APOA 11｜澳洲房产税务与折旧
-状态：土地税估值异议 · 折旧专题 · 卖房税务问答与试算器
+状态：土地税估值异议 · 自住房建造装修土地税资料卡 · 折旧专题 · 卖房税务问答与试算器
 阅读入口：https://apoa-org.github.io/organization-handbook/book-property-depreciation.html
+- 自住房在建或装修：2027年维州土地税豁免新规 · 研究资料卡 — https://apoa-org.github.io/organization-handbook/book-property-depreciation.html#vic-ppr-construction-land-tax-2027
 - 新篇｜同样一套百万澳元的房子，为什么各地市政费不一样？ — https://apoa-org.github.io/organization-handbook/australia-council-rates-property-valuations.html
 - 新篇｜维州土地税｜如何核查土地估值并提出异议？ — https://apoa-org.github.io/organization-handbook/victoria-land-tax-valuation-objection.html
 - 新篇｜人在海外，卖掉澳洲的房子，到底要交多少税？ — https://apoa-org.github.io/organization-handbook/foreign-resident-home-sale-tax.html
@@ -320,11 +321,12 @@
 - 卖房后的回顾与反思 · 待补充
 
 ## APOA 26｜有趣的居家生活
-状态：趣味房产与居住文化 · 6 篇正文 + 3 张研究资料卡 · 15 章待完整研究
+状态：趣味房产与居住文化 · 6 篇正文 + 4 张研究资料卡 · 15 章待完整研究
 阅读入口：https://apoa-org.github.io/organization-handbook/book-home-life.html
 - 澳洲人的后院与花园 · 待补充
 - 周末 DIY 与家庭装修文化 · 待补充
-- 老房子的改造前后 · 待补充
+- 第03章｜老房子的改造前后 · 研究资料卡 — https://apoa-org.github.io/organization-handbook/book-home-life.html#nz-midcentury-renovation-card
+  - 漏水老屋翻新后，首次置业家庭接手
 - 车库里的生活 · 第04章已有资料卡，待完整研究 — https://apoa-org.github.io/organization-handbook/book-home-life.html#garage-battery-safety-card
   - 圣诞收到电动滑板车，在哪儿充电？
 - 邻里之间的温暖故事 · 待补充
