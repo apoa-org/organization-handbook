@@ -720,9 +720,10 @@
 - 土地与建筑文化、八州领地建筑地图、住宅图鉴、街区生活、城市地标、交通变化、公共空间、社区影像 · 详细目录见书内
 
 ## APOA 50｜房产罪案档案
-状态：7 张已收录案例资料卡 · 后续研究持续完善
+状态：1 篇正文（PC002）＋7 张已收录案例资料卡 · 后续研究持续完善
 阅读入口：https://apoa-org.github.io/organization-handbook/book-property-crime-files.html
 - 墨尔本 Murrumbeena：旧宅翻修后创下当时单套住宅成交纪录 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc001
+- 第01篇｜一栋藏着15年秘密的悉尼老宅，后来卖了588万澳元 · 正文 — https://apoa-org.github.io/organization-handbook/greenwich-property-crime-three-sales.html
 - 悉尼 Greenwich：从旧屋到空地，再到588万澳元新宅 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc002
 - 昆州 Collingwood Park：受火灾损坏的住宅50万成交 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc003
 - 墨尔本 South Yarra：设计师遗产中的商铺与住宅 · 资料卡 — https://apoa-org.github.io/organization-handbook/book-property-crime-files.html#pc004
